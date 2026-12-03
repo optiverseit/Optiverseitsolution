@@ -108,6 +108,22 @@ const staticRoutes = [
       "website development Lalitpur Kathmandu Nepal, website development Kathmandu, website development Bhaktapur, website price in Nepal, website packages Lalitpur, web design Kathmandu, travel website development Nepal, clinic website Nepal, ecommerce website eSewa Khalti Nepal",
   },
   {
+    path: "/services/digital-marketing",
+    title: "Digital Marketing, Social Media & GBP Packages in Lalitpur, Kathmandu, Bhaktapur & Nepal | Optiverse",
+    description:
+      "Complete Social Media Management, Meta & Google Paid Ads, and Google Business Profile (GBP) packages in Lalitpur, Kathmandu, Bhaktapur & Nepal. Engineered to outperform 15+ local agencies with real ROI & lead generation.",
+    keywords:
+      "digital marketing Nepal, social media management Lalitpur Kathmandu Bhaktapur, Meta ads agency Nepal, Google Business Profile optimization Nepal, Facebook Instagram marketing packages Nepal, Optiverse IT Solution",
+  },
+  {
+    path: "/services/social-media-management",
+    title: "Social Media Management & Optimization Packages in Lalitpur, Kathmandu, Bhaktapur & Nepal | Optiverse",
+    description:
+      "Professional Social Media Management & Profile Optimization packages (Starter Rs. 15,000, Standard Rs. 30,000, Premium Rs. 45,000 & Custom) for Facebook, Instagram, LinkedIn, TikTok & Google Business Profile in Nepal.",
+    keywords:
+      "social media management Nepal, social media optimization Lalitpur Kathmandu Bhaktapur, Facebook Instagram management packages Nepal, LinkedIn management Nepal, reels shooting editing Kathmandu",
+  },
+  {
     path: "/work-process",
     title: "Our Work Process | Web Development & IT Solutions in Lalitpur, Kathmandu, Bhaktapur & Nepal",
     description:

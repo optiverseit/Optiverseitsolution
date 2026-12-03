@@ -64,12 +64,12 @@ export default function MainNavbar() {
   const services = [
     { title: "Website Development", desc: "Specialized custom website development services.", icon: <Globe size={24} className="text-green-600" />, href: "/services/website-development" },
     { title: "SEO", desc: "Improve rankings and traffic.", icon: <Search size={24} className="text-green-600" />, href: "/#services" },
-    { title: "Digital Marketing", desc: "Grow globally with measurable ROI.", icon: <Megaphone size={24} className="text-green-600" />, href: "/#services" },
+    { title: "Digital Marketing", desc: "SMM, Paid Ads & GBP Local Growth Packages.", icon: <Megaphone size={24} className="text-green-600" />, href: "/services/digital-marketing" },
     { title: "Video Production", desc: "Engaging video content.", icon: <Video size={24} className="text-green-600" />, href: "/#services" },
     { title: "Video Editing", desc: "Transform footage professionally.", icon: <Scissors size={24} className="text-green-600" />, href: "/#services" },
     { title: "Graphics Design", desc: "Brand identity visuals.", icon: <PenTool size={24} className="text-green-600" />, href: "/#services" },
-    { title: "Social Media Management", desc: "Audience growth strategy.", icon: <Users size={24} className="text-green-600" />, href: "/#services" },
-    { title: "Advertising", desc: "Promote products effectively.", icon: <BadgeDollarSign size={24} className="text-green-600" />, href: "/#services" },
+    { title: "Social Media Management", desc: "SMM & profile optimization packages.", icon: <Users size={24} className="text-green-600" />, href: "/services/social-media-management" },
+    { title: "Advertising", desc: "Meta, Google & local ad campaigns.", icon: <BadgeDollarSign size={24} className="text-green-600" />, href: "/services/digital-marketing" },
     { title: "IT Technical Service", desc: "Hardware & network support.", icon: <MonitorCog size={24} className="text-green-600" />, href: "/#services" },
   ];
 

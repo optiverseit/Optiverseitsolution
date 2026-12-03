@@ -109,12 +109,12 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a
-                  href="/#services"
+                <Link
+                  to="/services/digital-marketing"
                   className="transition hover:text-white hover:translate-x-1 inline-block duration-200"
                 >
                   Digital Marketing
-                </a>
+                </Link>
               </li>
               <li>
                 <a

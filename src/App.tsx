@@ -10,6 +10,8 @@ import BlogsPage from "./pages/BlogsPage";
 import BlogDetailPage from "./pages/BlogDetailPage";
 import WebsiteDevelopmentPage from "./pages/WebsiteDevelopmentPage";
 import WebsitePackageDetailPage from "./pages/WebsitePackageDetailPage";
+import DigitalMarketingPage from "./pages/DigitalMarketingPage";
+import SocialMediaManagementPage from "./pages/SocialMediaManagementPage";
 
 function App() {
   return (
@@ -35,6 +37,12 @@ function App() {
           <Route path="/services/website-development/:packageId" element={<WebsitePackageDetailPage />} />
           <Route path="/website-development" element={<Navigate to="/services/website-development" replace />} />
           <Route path="/website-development/:packageId" element={<WebsitePackageDetailPage />} />
+
+          {/* Digital Marketing, Social Media & GBP Packages Pages */}
+          <Route path="/services/digital-marketing" element={<DigitalMarketingPage />} />
+          <Route path="/digital-marketing" element={<Navigate to="/services/digital-marketing" replace />} />
+          <Route path="/services/social-media-management" element={<SocialMediaManagementPage />} />
+          <Route path="/social-media-management" element={<Navigate to="/services/social-media-management" replace />} />
         </Routes>
       </main>
     </BrowserRouter>
