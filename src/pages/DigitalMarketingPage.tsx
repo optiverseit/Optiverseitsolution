@@ -220,7 +220,7 @@ export default function DigitalMarketingPage() {
               Choose Your Growth &amp; Marketing Package
             </h2>
             <p className="mt-2.5 text-sm text-slate-600">
-              Switch between our <strong>Paid Marketing &amp; Advertisement</strong> plans,{" "}
+              <strong>Paid Marketing &amp; Advertisement</strong> plans,{" "}
               <strong>Social Media Management</strong>, or <strong>3 Customized Combined Packages</strong>{" "}
               (Management + Marketing + Ads + GBP).
             </p>
@@ -351,7 +351,7 @@ export default function DigitalMarketingPage() {
           <div className="overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
             <div className="grid grid-cols-1 md:grid-cols-12 bg-slate-900 text-white text-xs font-extrabold uppercase tracking-wider p-4">
               <div className="md:col-span-3">Area</div>
-              <div className="md:col-span-4 text-rose-300 hidden md:block">Typical Nepal Agencies (15–20 Audited)</div>
+              <div className="md:col-span-4 text-rose-300 hidden md:block">Typical Nepal Agencies</div>
               <div className="md:col-span-5 text-emerald-300 hidden md:block">Optiverse Advantage</div>
             </div>
             <div className="divide-y divide-slate-200 bg-white">
