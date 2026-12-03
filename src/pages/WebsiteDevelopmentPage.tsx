@@ -97,10 +97,56 @@ export default function WebsiteDevelopmentPage() {
   return (
     <>
       <SEOHead
-        title="Website Development Packages in Nepal | Starter, Growth & Custom Business Systems — Optiverse"
-        description="Transparent SME website packages in Nepal: Starter Website at 24,999/-, Growth + SEO Website at 44,999/-, and Custom Systems based on requirements. Featuring mobile-responsive design, local SEO, Google Business Profile, API dynamic pages, and eSewa/Khalti workflows."
-        keywords="website development nepal, website price in nepal, website packages kathmandu, web design lalitpur, optiverse it solution, esewa website integration, nepali sme website"
+        title="Website Development Packages in Lalitpur, Kathmandu, Bhaktapur & Nepal | Optiverse"
+        description="Transparent SME website packages in Lalitpur, Kathmandu, Bhaktapur & across Nepal: Starter Website at 24,999/-, Growth + SEO Website at 44,999/-, and Custom Systems based on requirements. Mobile-responsive design, local SEO, GBP setup, API dynamic pages & eSewa/Khalti workflows."
+        keywords="website development Lalitpur Kathmandu Nepal, website development Kathmandu, website development Bhaktapur, website price in Nepal, website packages Lalitpur, web design Kathmandu, travel website development Nepal, clinic website Nepal, ecommerce website eSewa Khalti Nepal, Optiverse IT Solution"
         canonicalPath="/services/website-development"
+        structuredData={[
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "@id": "https://optiverseits.com.np/services/website-development#webpage",
+            "url": "https://optiverseits.com.np/services/website-development",
+            "name": "Website Development Packages in Nepal — Optiverse IT Solution",
+            "description": "Transparent SME website packages in Nepal: Starter, Growth + SEO, and Custom Business Systems for Travel, Healthcare, Education, Hospitality, E-Commerce, Corporate, and Startups.",
+            "isPartOf": { "@id": "https://optiverseits.com.np/#website" },
+            "mainEntity": {
+              "@type": "OfferCatalog",
+              "name": "Optiverse SME Website Development Packages Nepal",
+              "itemListElement": coreWebsitePackages.map((pkg, idx) => ({
+                "@type": "Offer",
+                "position": idx + 1,
+                "name": pkg.name,
+                "url": `https://optiverseits.com.np/services/website-development/${pkg.id}`,
+                "description": pkg.tagline,
+                "priceCurrency": "NPR",
+                ...(pkg.priceNumber > 0 ? { "price": pkg.priceNumber } : {}),
+                "seller": { "@id": "https://optiverseits.com.np/#business" },
+              })),
+            },
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": "https://optiverseits.com.np/services/website-development#faq",
+            "mainEntity": faqs.map((item) => ({
+              "@type": "Question",
+              "name": item.q,
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": item.a,
+              },
+            })),
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://optiverseits.com.np/" },
+              { "@type": "ListItem", "position": 2, "name": "Website Development Packages", "item": "https://optiverseits.com.np/services/website-development" },
+            ],
+          },
+        ]}
       />
 
       {/* Modern Agency Hero Section */}

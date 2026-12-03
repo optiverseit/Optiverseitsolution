@@ -101,10 +101,49 @@ export default function WebsitePackageDetailPage() {
   return (
     <>
       <SEOHead
-        title={`${pkg.name} (${pkg.startingPrice}) | SME Website Package Nepal — Optiverse`}
-        description={`${pkg.name}: ${pkg.tagline}. Starting at ${pkg.startingPrice} with a timeline of ${pkg.timeline}. Best for ${pkg.bestFor}.`}
-        keywords={`${pkg.name}, website development nepal, website price kathmandu, ${pkg.tier}, optiverse it solution`}
+        title={`${pkg.name} (${pkg.startingPrice}) | Lalitpur, Kathmandu, Bhaktapur & Nepal — Optiverse`}
+        description={`${pkg.name}: ${pkg.tagline} Starting at ${pkg.startingPrice} with a timeline of ${pkg.timeline}. Serving businesses in Lalitpur, Kathmandu, Bhaktapur & Nepal. Best for ${pkg.bestFor}.`}
+        keywords={`${pkg.name}, ${pkg.tier}, website development Lalitpur, website development Kathmandu, website development Bhaktapur, website development Nepal, website price Kathmandu, web design Lalitpur, ${pkg.id.replace(/-/g, " ")}, Optiverse IT Solution`}
         canonicalPath={`/services/website-development/${pkg.id}`}
+        structuredData={[
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "@id": `https://optiverseits.com.np/services/website-development/${pkg.id}#service`,
+            "name": pkg.name,
+            "serviceType": pkg.tier,
+            "description": `${pkg.tagline} Best for: ${pkg.bestFor}`,
+            "url": `https://optiverseits.com.np/services/website-development/${pkg.id}`,
+            "provider": {
+              "@type": "LocalBusiness",
+              "@id": "https://optiverseits.com.np/#business",
+              "name": "Optiverse IT Solution Pvt. Ltd.",
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Lalitpur" },
+              { "@type": "City", "name": "Kathmandu" },
+              { "@type": "City", "name": "Bhaktapur" },
+              { "@type": "Country", "name": "Nepal" },
+            ],
+            "offers": {
+              "@type": "Offer",
+              "url": `https://optiverseits.com.np/services/website-development/${pkg.id}`,
+              "priceCurrency": "NPR",
+              ...(pkg.priceNumber > 0 ? { "price": pkg.priceNumber } : {}),
+              "availability": "https://schema.org/InStock",
+              "seller": { "@id": "https://optiverseits.com.np/#business" },
+            },
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://optiverseits.com.np/" },
+              { "@type": "ListItem", "position": 2, "name": "Website Development", "item": "https://optiverseits.com.np/services/website-development" },
+              { "@type": "ListItem", "position": 3, "name": pkg.name, "item": `https://optiverseits.com.np/services/website-development/${pkg.id}` },
+            ],
+          },
+        ]}
       />
 
       {/* User's Exact Header Design */}

@@ -82,10 +82,40 @@ export default function WorkProcess() {
   return (
     <>
       <SEOHead
-        title="Our Work Process | Website Development & IT Solutions — Optiverse IT Solution"
-        description="Explore Optiverse IT Solution's 6-step project delivery process — from consultation and UI/UX design to modern full-stack development, QA testing, and launch."
-        keywords="Optiverse work process, web development process Nepal, IT project workflow, agile web development Kathmandu"
+        title="Our Work Process | Web Development & IT Solutions in Lalitpur, Kathmandu, Bhaktapur & Nepal"
+        description="Explore Optiverse IT Solution's 6-step project delivery process for businesses in Lalitpur, Kathmandu, Bhaktapur & Nepal — from consultation and UI/UX design to full-stack development, SEO, QA testing, and launch."
+        keywords="Optiverse work process, web development process Lalitpur Kathmandu Bhaktapur Nepal, IT project workflow Nepal, agile web development Kathmandu"
         canonicalPath="/work-process"
+        structuredData={[
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://optiverseits.com.np/work-process#webpage",
+            "url": "https://optiverseits.com.np/work-process",
+            "name": "Our Work Process | Optiverse IT Solution Pvt. Ltd.",
+            "isPartOf": { "@id": "https://optiverseits.com.np/#website" },
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            "name": "How Optiverse IT Solution Builds & Launches Websites and IT Systems in Nepal",
+            "description": "Our transparent 6-step engineering and digital marketing delivery workflow from initial consultation to live deployment and growth support.",
+            "step": steps.map((s, idx) => ({
+              "@type": "HowToStep",
+              "position": idx + 1,
+              "name": s.title,
+              "text": s.desc,
+            })),
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://optiverseits.com.np/" },
+              { "@type": "ListItem", "position": 2, "name": "Work Process", "item": "https://optiverseits.com.np/work-process" },
+            ],
+          },
+        ]}
       />
       <section
         id="process"

@@ -282,7 +282,7 @@ const aboutPageSchema = {
   "@id": "https://optiverseits.com.np/about#webpage",
   "url": "https://optiverseits.com.np/about",
   "name": "About Optiverse IT Solution | Top IT Company in Nepal",
-  "description": "Learn about Optiverse IT Solution Pvt. Ltd. — a Lalitpur-based IT company founded in 2020, providing web development, SEO, digital marketing, video production, and IT support across Nepal.",
+  "description": "Learn about Optiverse I.T. Solution Pvt. Ltd. (Reg. No. 379341/82/83, PAN 622486583) — an officially registered Lalitpur-based IT company providing web development, SEO, digital marketing, video production, and IT support across Nepal.",
   "isPartOf": { "@id": "https://optiverseits.com.np/#website" },
   "inLanguage": "en-US",
   "breadcrumb": {
@@ -428,9 +428,9 @@ export default function About() {
   return (
     <div className="font-[Inter,sans-serif] text-gray-800 bg-white">
       <SEOHead
-        title="About Optiverse IT Solution Pvt. Ltd. | Leading IT Company in Nepal"
-        description="Optiverse IT Solution Pvt. Ltd. (OptiverseIT / OptiverseITSolution) is a premier IT company in Lalitpur, Nepal founded in 2020. Specializing in complete IT solutions, web development, SEO, and digital marketing."
-        keywords="about Optiverse IT Solution, Optiverse IT Solution Pvt Ltd, optiverseit, optiverseitsolution, it solution nepal, IT company Lalitpur Kathmandu, digital marketing company Nepal, SEO agency Nepal, web development company Nepal"
+        title="About Optiverse IT Solution Pvt. Ltd. | Lalitpur, Kathmandu, Bhaktapur & Nepal"
+        description="Optiverse I.T. Solution Pvt. Ltd. (Reg. No. 379341/82/83, PAN 622486583) — serving Lalitpur, Kathmandu, Bhaktapur & Nepal with web development, SEO, digital marketing, AI video creation, graphic designing & IT solutions."
+        keywords="about Optiverse IT Solution, IT company Lalitpur Kathmandu Nepal, IT company Kathmandu Nepal, IT company Bhaktapur Nepal, web development company Nepal, SEO agency Lalitpur Kathmandu, digital marketing company Nepal"
         canonicalPath="/about"
         structuredData={[aboutPageSchema, faqPageSchema, breadcrumbSchema]}
       />
@@ -675,9 +675,51 @@ export default function About() {
                   That should be the baseline — we treat it as the floor, not the ceiling."
                 </p>
               </div>
-              <p className="text-gray-600 text-[14px] leading-relaxed">
-                Optiverse IT Solution Pvt. Ltd. is an officially registered private limited IT company in Nepal (established in 2020), headquartered in Jawalakhel, Lalitpur. Registered under the Government of Nepal Office of the Company Registrar, our core in-house team includes full-stack software engineers, graphic designers, video producers, certified SEO analysts, and digital marketers who work directly with your business — without intermediaries or sub-contracting.
+              <p className="text-gray-600 text-[14px] leading-relaxed mb-6">
+                Optiverse I.T. Solution Pvt. Ltd. is an officially incorporated private limited IT company in Nepal (Reg. No. 379341/82/83, PAN 622486583), headquartered in Lalitpur Metropolitan City - 04, Jawalakhel. Registered under the Companies Act, 2006 with the Government of Nepal Office of the Company Registrar, our in-house team includes full-stack software engineers, graphic designers, video producers, certified SEO analysts, and digital marketers who work directly with your business — without intermediaries or sub-contracting.
               </p>
+
+              {/* Verified Government Registration Card */}
+              <div className="rounded-2xl border border-emerald-200 bg-white p-5 shadow-sm">
+                <div className="flex items-center gap-2.5 mb-3">
+                  <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-emerald-100 text-[#166534]">
+                    <CheckCircle2 className="h-4 w-4" />
+                  </span>
+                  <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#166534]">
+                    Verified Government of Nepal Registration
+                  </h3>
+                </div>
+                <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5 text-xs">
+                  <div>
+                    <dt className="text-gray-400 font-semibold">Registered Entity</dt>
+                    <dd className="text-gray-900 font-bold">Optiverse I.T. Solution Pvt. Ltd.</dd>
+                  </div>
+                  <div>
+                    <dt className="text-gray-400 font-semibold">Company Reg. No. (OCR)</dt>
+                    <dd className="text-gray-900 font-bold">379341/82/83</dd>
+                  </div>
+                  <div>
+                    <dt className="text-gray-400 font-semibold">PAN No.</dt>
+                    <dd className="text-gray-900 font-bold">622486583</dd>
+                  </div>
+                  <div>
+                    <dt className="text-gray-400 font-semibold">Incorporation Year</dt>
+                    <dd className="text-gray-900 font-bold">2025</dd>
+                  </div>
+                  <div className="sm:col-span-2">
+                    <dt className="text-gray-400 font-semibold">Issuing Authority</dt>
+                    <dd className="text-gray-800 font-medium">
+                      Office of the Company Registrar, Ministry of Industry, Commerce &amp; Supplies, Govt. of Nepal
+                    </dd>
+                  </div>
+                  <div className="sm:col-span-2">
+                    <dt className="text-gray-400 font-semibold">Registered Office</dt>
+                    <dd className="text-gray-800 font-medium">
+                      Lalitpur Metropolitan City - 04, Lalitpur, Bagmati Province, Nepal
+                    </dd>
+                  </div>
+                </dl>
+              </div>
             </div>
 
             <div className="grid gap-4">

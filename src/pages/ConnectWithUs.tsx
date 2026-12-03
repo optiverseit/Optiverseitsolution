@@ -2,8 +2,30 @@ import { useEffect } from "react";
 import ContactSection from "../components/hero/ContactSection";
 import Footer from "../components/hero/Footer";
 import waveTexture from "../assets/hero/wave-texture.png";
-import { MapPin, Mail, Phone, Clock } from "lucide-react";
+import { MapPin, Mail, Phone, Clock, ExternalLink } from "lucide-react";
 import SEOHead from "../components/seo/SEOHead";
+import { BUSINESS_ENTITY, getLocalBusinessReference } from "../data/businessEntity";
+
+const contactPageSchema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": `${BUSINESS_ENTITY.url}/connect-with-us#webpage`,
+    "url": `${BUSINESS_ENTITY.url}/connect-with-us`,
+    "name": "Contact Optiverse IT Solution Pvt. Ltd. | IT Company in Lalitpur, Nepal",
+    "description": "Get in touch with Optiverse IT Solution Pvt. Ltd. in Jawalakhel, Lalitpur, Nepal for custom web development, SEO, digital marketing, and IT solutions.",
+    "isPartOf": { "@id": `${BUSINESS_ENTITY.url}/#website` },
+    "mainEntity": getLocalBusinessReference(),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": `${BUSINESS_ENTITY.url}/` },
+      { "@type": "ListItem", "position": 2, "name": "Connect With Us", "item": `${BUSINESS_ENTITY.url}/connect-with-us` },
+    ],
+  },
+];
 
 export default function ConnectWithUs() {
   useEffect(() => {
@@ -13,10 +35,11 @@ export default function ConnectWithUs() {
   return (
     <>
       <SEOHead
-        title="Contact Optiverse IT Solution Pvt. Ltd. | IT Company in Lalitpur Nepal"
-        description="Contact Optiverse IT Solution Pvt. Ltd. (OptiverseIT) in Jawalakhel, Lalitpur, Nepal. Reach out for custom web development, SEO, digital marketing, and IT solutions."
-        keywords="contact Optiverse IT Solution, Optiverse IT Solution Lalitpur, IT company Kathmandu Nepal, optiverseit contact, optiverse phone email"
+        title="Contact Optiverse IT Solution Pvt. Ltd. | Lalitpur, Kathmandu, Bhaktapur & Nepal"
+        description="Contact Optiverse IT Solution Pvt. Ltd. (OptiverseIT) at Pulchowk - Dhobighat Rd, Jawalakhel, Lalitpur, Nepal. Serving Lalitpur, Kathmandu, Bhaktapur & Nepal for web development, SEO, digital marketing, video production & IT solutions."
+        keywords="contact Optiverse IT Solution, IT company Lalitpur Kathmandu Nepal, IT company Kathmandu Nepal, IT company Bhaktapur Nepal, Jawalakhel IT agency, web development SEO Lalitpur, optiverseit contact"
         canonicalPath="/connect-with-us"
+        structuredData={contactPageSchema}
       />
       {/* ── Page Hero Banner ── */}
       <section className="relative overflow-hidden bg-[#071c54] py-12 sm:py-16 px-6">
@@ -52,7 +75,17 @@ export default function ConnectWithUs() {
                   <MapPin size={18} />
                 </div>
                 <p className="text-white/50 text-[11px] font-semibold uppercase tracking-wider">Our Office</p>
-                <p className="text-white text-sm font-semibold leading-snug">Jawalakhel, Lalitpur</p>
+                <p className="text-white text-sm font-semibold leading-snug">
+                  {BUSINESS_ENTITY.address.fullDisplay}
+                </p>
+                <a
+                  href={BUSINESS_ENTITY.gbp.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#fbbf24] hover:underline mt-0.5"
+                >
+                  View Google Business Profile <ExternalLink size={12} />
+                </a>
               </div>
 
               {/* Email */}
@@ -89,13 +122,16 @@ export default function ConnectWithUs() {
                 </a>
               </div>
 
-              {/* Response Time */}
+              {/* Open Time & Response */}
               <div className="flex flex-col gap-2 bg-white/8 border border-white/10 rounded-2xl p-4 backdrop-blur-sm">
                 <div className="w-9 h-9 rounded-xl bg-[#d97706]/20 border border-[#d97706]/30 flex items-center justify-center text-[#d97706]">
                   <Clock size={18} />
                 </div>
-                <p className="text-white/50 text-[11px] font-semibold uppercase tracking-wider">Response Time</p>
-                <p className="text-white text-sm font-semibold leading-snug">Within 24 hours</p>
+                <p className="text-white/50 text-[11px] font-semibold uppercase tracking-wider">Open Hours</p>
+                <p className="text-white text-sm font-semibold leading-snug">
+                  9:00 AM to 6:00 PM
+                </p>
+                <p className="text-white/75 text-xs">Sunday to Friday</p>
               </div>
             </div>
 

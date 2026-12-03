@@ -107,13 +107,16 @@ export function generateBlogDetailSeo(article: BlogArticle): BlogSeoPayload {
     seoDesc = seoDesc.substring(0, 152).trim() + "...";
   }
 
-  // 3. Keyword Optimization with localized search intent
+  // 3. Keyword Optimization with localized search intent (Lalitpur, Kathmandu, Bhaktapur, Nepal)
   const coreKeywords = [
     article.category,
     ...(article.tags || []),
-    "Nepal IT blog",
-    "Digital Marketing Nepal",
-    "Kathmandu tech guides",
+    `${article.category} Lalitpur`,
+    `${article.category} Kathmandu`,
+    `${article.category} Bhaktapur`,
+    `${article.category} Nepal`,
+    "IT company Lalitpur Kathmandu Nepal",
+    "Digital Marketing Lalitpur Kathmandu Bhaktapur Nepal",
     "Optiverse IT Solution Lalitpur",
   ];
   const seoKeywords = Array.from(new Set(coreKeywords)).join(", ");
@@ -319,11 +322,11 @@ export function generateBlogListingSeo(articles: BlogArticle[]) {
   };
 
   return {
-    title: "Digital Marketing, SEO & Tech Blogs Nepal | Optiverse IT Solution",
+    title: "Digital Marketing, SEO & Tech Blogs | Lalitpur, Kathmandu, Bhaktapur & Nepal — Optiverse",
     description:
-      "Actionable guides on custom web development pricing, Google first-page SEO rankings, performance Meta ads, and branding in Nepal by Optiverse IT Solution.",
+      "Actionable guides on custom web development pricing, Google first-page SEO rankings, Meta ads, video production, and branding in Lalitpur, Kathmandu, Bhaktapur & Nepal.",
     keywords:
-      "Nepal tech blog, digital marketing blog Nepal, website development cost Nepal, SEO guide Kathmandu, social media marketing Nepal, IT company Lalitpur blogs",
+      "tech blog Lalitpur Kathmandu Nepal, digital marketing blog Nepal, website development cost Kathmandu, SEO guide Lalitpur, social media marketing Bhaktapur Nepal, IT company Lalitpur blogs",
     canonicalPath,
     ogType: "website" as const,
     structuredData: [blogListingSchema, breadcrumbSchema],

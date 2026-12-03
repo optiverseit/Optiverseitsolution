@@ -1,5 +1,5 @@
 import logo from "../../assets/Logo/Logo.png";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin, Clock } from "lucide-react";
 import { Link } from "react-router-dom";
 
 export default function Footer() {
@@ -62,10 +62,34 @@ export default function Footer() {
                 </div>
               </div>
 
-              {/* Location */}
+              {/* Location / Google Business Profile */}
+              <div className="flex items-start gap-3">
+                <MapPin size={16} className="shrink-0 text-green-400 mt-0.5" />
+                <div className="space-y-1">
+                  <a
+                    href="https://maps.app.goo.gl/FFD6Kj2N1bFB2dMi8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Find Optiverse IT Solution Pvt. Ltd. on Google Business Profile"
+                    className="block transition hover:text-white leading-snug"
+                  >
+                    Pulchowk - Dhobighat Rd, Jawalakhel, Lalitpur 44700, Nepal
+                  </a>
+                  <a
+                    href="https://maps.app.goo.gl/FFD6Kj2N1bFB2dMi8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-green-400 hover:text-green-300 transition"
+                  >
+                    Google Business Profile ↗
+                  </a>
+                </div>
+              </div>
+
+              {/* Open Hours */}
               <div className="flex items-center gap-3">
-                <MapPin size={16} className="shrink-0 text-green-400" />
-                <span>Jawalakhel, Lalitpur, Nepal</span>
+                <Clock size={16} className="shrink-0 text-green-400" />
+                <span>9:00 AM to 6:00 PM (Sunday to Friday)</span>
               </div>
             </div>
           </div>
@@ -245,10 +269,15 @@ export default function Footer() {
             </a>
           </div>
 
-          {/* RIGHT: Copyright */}
-          <p className="text-xs sm:text-sm text-white/50">
-            © 2025 Optiverse I.T. Solution Pvt. Ltd. All rights reserved.
-          </p>
+          {/* RIGHT: Copyright & Registration */}
+          <div className="text-xs sm:text-sm text-white/55 sm:text-right space-y-1">
+            <p className="text-white/70 font-medium">
+              Reg. No: 379341/82/83 • PAN: 622486583 • Office of the Company Registrar, Govt. of Nepal
+            </p>
+            <p className="text-xs text-white/50">
+              © 2025 Optiverse I.T. Solution Pvt. Ltd. All rights reserved.
+            </p>
+          </div>
         </div>
       </div>
     </footer>

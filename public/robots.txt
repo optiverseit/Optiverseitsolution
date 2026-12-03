@@ -1,13 +1,19 @@
-﻿# Optiverse IT Solution - robots.txt
+# Optiverse IT Solution Pvt. Ltd. - robots.txt
 # https://optiverseits.com.np
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
 
 User-agent: *
 Allow: /
 Disallow: /dist/
 Disallow: /*.json$
-
-# Crawl-delay for bots
-Crawl-delay: 10
 
 # Sitemaps
 Sitemap: https://optiverseits.com.np/sitemap.xml

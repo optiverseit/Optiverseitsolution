@@ -18,10 +18,10 @@ export function generateServicesCatalogSchema() {
         "name": "Optiverse IT Solution Pvt. Ltd."
       },
       "areaServed": [
-        { "@type": "Country", "name": "Nepal" },
-        { "@type": "City", "name": "Kathmandu" },
         { "@type": "City", "name": "Lalitpur" },
+        { "@type": "City", "name": "Kathmandu" },
         { "@type": "City", "name": "Bhaktapur" },
+        { "@type": "Country", "name": "Nepal" },
         { "@type": "AdministrativeArea", "name": "Bagmati Province" }
       ],
       "hasOfferCatalog": {

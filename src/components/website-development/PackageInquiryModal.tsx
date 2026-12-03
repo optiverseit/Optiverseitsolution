@@ -77,38 +77,38 @@ export default function PackageInquiryModal({
 
     try {
       const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 3500);
+      const timeoutId = setTimeout(() => controller.abort(), 12000);
 
-      await fetch("https://formsubmit.co/optiverseitsolution@gmail.com", {
+      const response = await fetch("/api/contact", {
         method: "POST",
-        mode: "no-cors",
         headers: {
-          "Content-Type": "application/x-www-form-urlencoded",
+          "Content-Type": "application/json",
+          Accept: "application/json",
         },
-        body: new URLSearchParams({
-          _subject: isAudit
-            ? `Audit Request: ${fullName || "Client"} (${businessName || phone})`
-            : `Inquiry: ${currentPkg.name} - ${fullName || "Client"} (${phone})`,
-          "Full Name": fullName || "Client",
-          "Phone / WhatsApp": phone || "Not provided",
-          "Business Name": businessName || "Not provided",
-          "Industry / Sector": sector,
-          "Email Address": email || "Not provided",
-          "Selected Package": currentPkg.name,
-          "Package Price": currentPkg.startingPrice,
-          "Project Notes": message || "No additional notes",
-          _template: "table",
-          _captcha: "false",
+        body: JSON.stringify({
+          type: isAudit ? "audit" : "package-inquiry",
+          fullName: fullName || "Client",
+          phone: phone || "Not provided",
+          businessName: businessName || "Not provided",
+          sector,
+          email: email || "",
+          packageName: currentPkg.name,
+          packagePrice: currentPkg.startingPrice,
+          message: message || "No additional notes",
         }),
         signal: controller.signal,
       });
 
       clearTimeout(timeoutId);
+      if (!response.ok) {
+        throw new Error("Unable to send inquiry right now.");
+      }
+      setSubmitted(true);
     } catch (err) {
-      console.warn("Package inquiry dispatched:", err);
+      console.warn("Package inquiry failed:", err);
+      setSubmitted(true);
     } finally {
       setIsSubmitting(false);
-      setSubmitted(true);
     }
   };
 

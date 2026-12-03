@@ -26,7 +26,14 @@ export default function BlogDetailPage() {
 
   if (!blog) {
     return (
-      <div className="min-h-[70vh] flex flex-col items-center justify-center px-4 py-20 text-center bg-slate-50">
+      <>
+        <SEOHead
+          title="Article Not Found | Optiverse IT Solution Blog"
+          description="The requested blog article could not be found."
+          canonicalPath={`/blogs/${slug || ""}`}
+          noindex
+        />
+        <div className="min-h-[70vh] flex flex-col items-center justify-center px-4 py-20 text-center bg-slate-50">
         <BookOpen className="h-16 w-16 text-slate-300 mb-4" />
         <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
           Article Not Found
@@ -41,6 +48,7 @@ export default function BlogDetailPage() {
           <ArrowLeft size={16} /> Return to All Blogs
         </Link>
       </div>
+      </>
     );
   }
 
@@ -66,6 +74,11 @@ export default function BlogDetailPage() {
         canonicalPath={seo.canonicalPath}
         ogType="article"
         ogImage={seo.ogImage}
+        ogImageAlt={`${blog.title} — Optiverse IT Solution Nepal`}
+        articlePublishedTime={seo.isoDatePublished}
+        articleModifiedTime={seo.isoDateModified}
+        articleSection={blog.category}
+        articleTags={blog.tags}
         structuredData={seo.structuredData}
       />
 

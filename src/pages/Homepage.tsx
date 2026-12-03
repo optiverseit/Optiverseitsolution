@@ -31,7 +31,14 @@ const localBusinessSchema = {
   "@type": ["LocalBusiness", "ProfessionalService", "ITService"],
   "@id": "https://optiverseits.com.np/#business",
   "name": "Optiverse IT Solution Pvt. Ltd.",
-  "legalName": "Optiverse IT Solution Pvt. Ltd.",
+  "legalName": "Optiverse I.T. Solution Pvt. Ltd.",
+  "foundingDate": "2025",
+  "taxID": "622486583",
+  "identifier": {
+    "@type": "PropertyValue",
+    "name": "Company Registration No.",
+    "value": "379341/82/83"
+  },
   "alternateName": [
     "Optiverse IT Solution",
     "OptiverseIT",
@@ -44,11 +51,19 @@ const localBusinessSchema = {
   ],
   "image": "https://optiverseits.com.np/og-image.jpg",
   "url": "https://optiverseits.com.np",
-  "telephone": "+9779803713931",
+  "hasMap": "https://maps.app.goo.gl/FFD6Kj2N1bFB2dMi8",
+  "telephone": "+977-9803713931",
   "email": "optiverseitsolution@gmail.com",
   "priceRange": "$$",
   "currenciesAccepted": "NPR, USD",
-  "paymentAccepted": "Cash, Bank Transfer, eSewa, Khalti",
+  "paymentAccepted": "Cash, Bank Transfer, eSewa, Khalti, Fonepay",
+  "sameAs": [
+    "https://maps.app.goo.gl/FFD6Kj2N1bFB2dMi8",
+    "https://www.google.com/maps/place/Optiverse+IT+Solution/@27.6758635,85.2981705,16z/data=!4m10!1m2!2m1!1sOptiverse+IT+Solution+Pvt.+Ltd.!3m6!1s0x39eb197b9b24a9dd:0xdeeb481255d59f1c!8m2!3d27.6758637!4d85.3077192!15sCh9PcHRpdmVyc2UgSVQgU29sdXRpb24gUHZ0LiBMdGQuWh8iHW9wdGl2ZXJzZSBpdCBzb2x1dGlvbiBwdnQgbHRkkgEUaW5mb3JtYXRpb25fc2VydmljZXPgAQA!16s%2Fg%2F11ypr76f59",
+    "https://www.facebook.com/people/Optiverse-IT-Solution-Pvt-Ltd/61583595820792/",
+    "https://www.instagram.com/optiverseitsolution/",
+    "https://np.linkedin.com/company/optiverse-it-solution"
+  ],
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Pulchowk - Dhobighat Rd, Jawalakhel",
@@ -59,14 +74,14 @@ const localBusinessSchema = {
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 27.6644,
-    "longitude": 85.3188
+    "latitude": 27.6758637,
+    "longitude": 85.3077192
   },
   "areaServed": [
+    { "@type": "City", "name": "Lalitpur", "containedInPlace": { "@type": "Country", "name": "Nepal" } },
+    { "@type": "City", "name": "Kathmandu", "containedInPlace": { "@type": "Country", "name": "Nepal" } },
+    { "@type": "City", "name": "Bhaktapur", "containedInPlace": { "@type": "Country", "name": "Nepal" } },
     { "@type": "Country", "name": "Nepal" },
-    { "@type": "City", "name": "Kathmandu" },
-    { "@type": "City", "name": "Lalitpur" },
-    { "@type": "City", "name": "Bhaktapur" },
     { "@type": "AdministrativeArea", "name": "Bagmati Province" }
   ],
   "knowsAbout": [
@@ -178,9 +193,9 @@ export default function HomePage() {
   return (
     <>
       <SEOHead
-        title="Optiverse IT Solution Pvt. Ltd. | Best IT Solution & Web Agency Nepal"
-        description="Optiverse IT Solution Pvt. Ltd. (OptiverseIT / OptiverseITSolution) is Nepal's premier IT solution company in Lalitpur. Custom web development, SEO services, digital marketing, AI video creation & tech consulting."
-        keywords="optiverse it solution, optiverse it solution pvt ltd, optiverseit, optiverseitsolution, it solution, itsolution, it solutions nepal, it company nepal, optiverse, optiverse its, optiverse it, best it solution company nepal, digital marketing Nepal, SEO services Nepal, branding agency Nepal, web development Nepal, IT company Lalitpur Kathmandu"
+        title="Optiverse IT Solution Pvt. Ltd. | IT Solutions, Web Development & SEO in Lalitpur, Kathmandu, Bhaktapur & Nepal"
+        description="Optiverse IT Solution Pvt. Ltd. — Top IT company in Lalitpur, Kathmandu, Bhaktapur & Nepal. Custom web development, SEO services, digital marketing, AI video creation, graphic designing, social media management & IT support."
+        keywords="IT company Lalitpur Kathmandu Nepal, web development Lalitpur, web development Kathmandu, web development Bhaktapur, website development Nepal, SEO services Lalitpur, SEO services Kathmandu, SEO services Bhaktapur, SEO Nepal, digital marketing Lalitpur Kathmandu Bhaktapur Nepal, AI video creation Nepal, video production Kathmandu, graphic designing Lalitpur, social media management Nepal, Optiverse IT Solution Pvt. Ltd., optiverseitsolution"
         canonicalPath="/"
         structuredData={[
           homePageSchema,

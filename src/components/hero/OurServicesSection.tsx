@@ -9,6 +9,7 @@ import {
   ChevronRight,
   ArrowRight,
 } from "lucide-react";
+import hotelWebsiteImg from "../../assets/sectors/hotel-premium.jpg";
 
 type Highlight = {
   title: string;
@@ -201,6 +202,27 @@ export const services: ServiceCategory[] = [
           {
             title: "Sustained Organic Growth",
             text: "Long-term SEO strategies including content clusters, internal linking architecture, and authority backlink acquisition that compound in value month after month.",
+          },
+        ],
+      },
+      {
+        title: "Hotel Website Service",
+        shortTitle: "Hotel Website",
+        image: hotelWebsiteImg,
+        description:
+          "Hospitality brands, boutique hotels, resorts, and hotel operators need a high-converting digital presence that drives direct room bookings without losing 15–25% commission to third-party OTAs. Our Hotel Website Service is purpose-built for Boutique Hotels, Hotel Operators, and multi-property hospitality groups—combining luxury visual storytelling, room & suite showcases, seasonal tariff calendars, and a seamless Hotel Booking and Reservation engine. Guests can check live room availability, compare room categories, reserve suites or banquet halls, and pay deposits directly via eSewa, Khalti, Fonepay, or international cards.",
+        highlights: [
+          {
+            title: "Boutique Hotel & Resort Showcase",
+            text: "Bespoke hospitality UI/UX highlighting rooms, suites, dining menus, amenities, photo galleries, and guest reviews to elevate direct brand trust.",
+          },
+          {
+            title: "Hotel Operator & Multi-Property CMS",
+            text: "Centralized dashboard for hotel operators to manage room inventory, seasonal rates, festive packages, promo codes, and property notices effortlessly.",
+          },
+          {
+            title: "Hotel Booking & Reservation Engine",
+            text: "Real-time check-in/check-out availability, instant room & table reservation workflows, automated booking confirmations, and eSewa/Khalti/Fonepay deposits.",
           },
         ],
       },
