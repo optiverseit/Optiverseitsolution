@@ -29,6 +29,7 @@ import {
   type DMPackageCategory,
 } from "../data/digitalMarketingPackagesData";
 import { BUSINESS_ENTITY } from "../data/businessEntity";
+import DigitalMarketingHeroVisual from "../components/digital-marketing/DigitalMarketingHeroVisual";
 
 export default function DigitalMarketingPage() {
   const [activeTab, setActiveTab] = useState<DMPackageCategory | "all">("marketing");
@@ -147,40 +148,46 @@ export default function DigitalMarketingPage() {
         />
 
         <div className="relative z-10 mx-auto max-w-7xl">
-          <div className="max-w-3xl">
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
-              Social Media, Paid Ads &amp;{" "}
-              <span className="bg-gradient-to-r from-emerald-400 via-lime-300 to-cyan-300 bg-clip-text text-transparent">
-                Google Business Growth
-              </span>
-            </h1>
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="lg:col-span-7">
+              <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
+                Social Media, Paid Ads &amp;{" "}
+                <span className="bg-gradient-to-r from-emerald-400 via-lime-300 to-cyan-300 bg-clip-text text-transparent">
+                  Google Business Growth
+                </span>
+              </h1>
 
-            <p className="mt-5 text-sm sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-              Stop paying for empty likes. Our unified Management, Marketing, Paid Advertising, and
-              Google Business Profile (GBP) packages turn local searches and social scrollers
-              into qualified leads and paying customers.
-            </p>
+              <p className="mt-5 text-sm sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+                Stop paying for empty likes. Our unified Management, Marketing, Paid Advertising, and
+                Google Business Profile (GBP) packages turn local searches and social scrollers
+                into qualified leads and paying customers.
+              </p>
 
-            <div className="mt-8 flex flex-wrap gap-3.5">
-              <a
-                href="#dm-packages"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#166534] hover:bg-[#15803d] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-950/50 transition"
-              >
-                Explore All Packages <ArrowRight size={16} />
-              </a>
-              <a
-                href="#gbp-local-seo"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 hover:bg-white/15 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition"
-              >
-                <MapPin size={16} className="text-emerald-400" /> Why GBP Matters
-              </a>
-              <button
-                type="button"
-                onClick={openAuditModal}
-                className="inline-flex items-center gap-2 rounded-xl border border-amber-400/40 bg-amber-500/15 hover:bg-amber-500/25 px-6 py-3.5 text-sm font-bold text-amber-200 transition cursor-pointer"
-              >
-                Free GBP &amp; Ad Audit
-              </button>
+              <div className="mt-8 flex flex-wrap gap-3.5">
+                <a
+                  href="#dm-packages"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#166534] hover:bg-[#15803d] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-950/50 transition"
+                >
+                  Explore All Packages <ArrowRight size={16} />
+                </a>
+                <a
+                  href="#gbp-local-seo"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 hover:bg-white/15 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition"
+                >
+                  <MapPin size={16} className="text-emerald-400" /> Why GBP Matters
+                </a>
+                <button
+                  type="button"
+                  onClick={openAuditModal}
+                  className="inline-flex items-center gap-2 rounded-xl border border-amber-400/40 bg-amber-500/15 hover:bg-amber-500/25 px-6 py-3.5 text-sm font-bold text-amber-200 transition cursor-pointer"
+                >
+                  Free GBP &amp; Ad Audit
+                </button>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5 flex justify-center">
+              <DigitalMarketingHeroVisual />
             </div>
           </div>
 

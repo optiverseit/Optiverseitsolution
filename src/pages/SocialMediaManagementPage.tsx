@@ -24,6 +24,7 @@ import {
   type DMPackage,
 } from "../data/digitalMarketingPackagesData";
 import { BUSINESS_ENTITY } from "../data/businessEntity";
+import SmmHeroVisual from "../components/digital-marketing/SmmHeroVisual";
 
 const optimizationModules = [
   {
@@ -141,33 +142,39 @@ export default function SocialMediaManagementPage() {
         />
 
         <div className="relative z-10 mx-auto max-w-7xl">
-          <div className="max-w-3xl">
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
-              Social Media Management &amp;{" "}
-              <span className="bg-gradient-to-r from-emerald-400 via-lime-300 to-cyan-300 bg-clip-text text-transparent">
-                Profile Optimization
-              </span>
-            </h1>
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="lg:col-span-7">
+              <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
+                Social Media Management &amp;{" "}
+                <span className="bg-gradient-to-r from-emerald-400 via-lime-300 to-cyan-300 bg-clip-text text-transparent">
+                  Profile Optimization
+                </span>
+              </h1>
 
-            <p className="mt-5 text-sm sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-              Consistent, high-trust brand presence across Facebook, Instagram, LinkedIn, and
-              Google Business Profile, complete with custom graphics, Reels shooting &amp; editing,
-              content calendars, and monthly reporting.
-            </p>
+              <p className="mt-5 text-sm sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+                Consistent, high-trust brand presence across Facebook, Instagram, LinkedIn, and
+                Google Business Profile, complete with custom graphics, Reels shooting &amp; editing,
+                content calendars, and monthly reporting.
+              </p>
 
-            <div className="mt-8 flex flex-wrap gap-3.5">
-              <a
-                href="#smm-packages"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#166534] hover:bg-[#15803d] px-6 py-3.5 text-sm font-bold text-white shadow-lg transition"
-              >
-                View SMM Packages <ArrowRight size={16} />
-              </a>
-              <Link
-                to="/services/digital-marketing"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 hover:bg-white/15 px-6 py-3.5 text-sm font-bold text-white transition"
-              >
-                Need Paid Ads Too? View Digital Marketing
-              </Link>
+              <div className="mt-8 flex flex-wrap gap-3.5">
+                <a
+                  href="#smm-packages"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#166534] hover:bg-[#15803d] px-6 py-3.5 text-sm font-bold text-white shadow-lg transition"
+                >
+                  View SMM Packages <ArrowRight size={16} />
+                </a>
+                <Link
+                  to="/services/digital-marketing"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 hover:bg-white/15 px-6 py-3.5 text-sm font-bold text-white transition"
+                >
+                  Need Paid Ads Too? View Digital Marketing
+                </Link>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5 flex justify-center">
+              <SmmHeroVisual />
             </div>
           </div>
 
