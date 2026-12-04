@@ -127,12 +127,6 @@ const localBusinessSchema = {
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Paid Advertising & PPC Management Nepal", "description": "Targeted Google Ads, Meta Facebook & Instagram ads, TikTok ads, and conversion-optimized ad funnels." } }
     ]
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "47",
-    "bestRating": "5"
-  },
   "review": [
     {
       "@type": "Review",
