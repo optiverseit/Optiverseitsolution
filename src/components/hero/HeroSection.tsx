@@ -94,7 +94,7 @@ export default function HeroSection() {
             Your Success Our Mission
           </h2>
 
-          <div className="mt-5 sm:mt-6 flex flex-col gap-4 sm:flex-row">
+          <div className="mt-5 sm:mt-6 flex flex-wrap gap-3.5">
             <a
               href="#services"
               className="inline-flex items-center justify-center rounded-md bg-amber-600 px-6 py-3 text-base font-semibold text-white transition hover:bg-amber-700 shadow-lg shadow-amber-950/20"
@@ -106,9 +106,9 @@ export default function HeroSection() {
             <Link
               to="/connect-with-us"
               className="inline-flex items-center justify-center rounded-md border border-white/30 bg-white/10 px-6 py-3 text-base font-semibold text-white backdrop-blur-sm transition hover:bg-white/20"
-              aria-label="Get a free consultation"
+              aria-label="Book a free consultation"
             >
-              Free Consultation
+              Book Free Consultation
             </Link>
           </div>
         </div>

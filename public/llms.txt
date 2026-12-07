@@ -1,0 +1,37 @@
+# Optiverse IT Solution Pvt. Ltd.
+
+> Premier IT company in Lalitpur, Kathmandu, Bhaktapur & Nepal providing custom website development, SEO services, performance digital marketing (Meta & Google Ads), social media management, Reels & AI video production, graphic design, and enterprise IT solutions.
+
+## Core Pages
+
+- [Home](https://optiverseits.com.np/): Overview of Optiverse IT Solution's IT, web engineering, SEO, and digital growth services in Nepal.
+- [About Us](https://optiverseits.com.np/about): Company background, mission, Lalitpur office details, and team capabilities.
+- [Work Process](https://optiverseits.com.np/work-process): Agile discovery, UI/UX prototyping, engineering, QA, and launch workflow.
+- [Connect With Us](https://optiverseits.com.np/connect-with-us): Book a free consultation, request a quote, or contact via phone/WhatsApp.
+- [Blogs & Insights](https://optiverseits.com.np/blogs): Practical guides on website cost in Nepal, SEO strategies, Meta Ads ROI, branding, and video marketing.
+
+## Services & Packages
+
+- [Website Development Packages](https://optiverseits.com.np/services/website-development): Custom websites, e-commerce stores (eSewa/Khalti), booking portals, and business systems across 7+ industries (Starter Rs. 24,999/-, Growth + SEO Rs. 44,999/-, Custom Systems).
+  - [Starter Website](https://optiverseits.com.np/services/website-development/starter-website)
+  - [Growth + SEO Website](https://optiverseits.com.np/services/website-development/growth-website-marketing)
+  - [Custom Business System](https://optiverseits.com.np/services/website-development/custom-business-system)
+- [Digital Marketing, Paid Ads & GBP Packages](https://optiverseits.com.np/services/digital-marketing): Paid Marketing & Advertisement plans (Rs. 14,000 – 50,000/mo, plus Rs. 1,000/- Low Budget plan) and 3 Customized Combined Packages (Starter Rs. 28,999/-, Growth Rs. 49,999/-, Premium Rs. 79,999/-) unifying Management, Paid Ads, Reels, Meta Pixel/CAPI & Google Business Profile (GBP).
+- [Social Media Management & Optimization](https://optiverseits.com.np/services/social-media-management): Monthly organic content, custom posts & carousels, on-site/studio Reels shooting & DaVinci editing, bilingual EN/NP captions, and GBP sync (Starter Rs. 15,000/-, Standard Rs. 30,000/-, Premium Rs. 45,000/-, and Custom).
+
+## Industry-Specific Website Solutions
+
+- Travel & Tours: [Starter](https://optiverseits.com.np/services/website-development/travel-starter-website), [Growth](https://optiverseits.com.np/services/website-development/travel-growth-website), [Custom Portal](https://optiverseits.com.np/services/website-development/travel-custom-system)
+- Clinics & Healthcare: [Starter](https://optiverseits.com.np/services/website-development/clinic-starter-website), [Growth](https://optiverseits.com.np/services/website-development/clinic-growth-website), [Custom Portal](https://optiverseits.com.np/services/website-development/clinic-custom-system)
+- Schools & Consultancies: [Starter](https://optiverseits.com.np/services/website-development/school-starter-website), [Growth](https://optiverseits.com.np/services/website-development/school-growth-website), [Custom CRM](https://optiverseits.com.np/services/website-development/school-custom-system)
+- Hotels & Hospitality: [Starter](https://optiverseits.com.np/services/website-development/hotel-starter-website), [Growth](https://optiverseits.com.np/services/website-development/hotel-growth-website), [Custom Booking](https://optiverseits.com.np/services/website-development/hotel-custom-system)
+- Retail & E-Commerce: [Starter](https://optiverseits.com.np/services/website-development/retail-starter-website), [Growth](https://optiverseits.com.np/services/website-development/retail-growth-website), [Custom Engine](https://optiverseits.com.np/services/website-development/retail-custom-system)
+- Corporate & Firms: [Starter](https://optiverseits.com.np/services/website-development/corporate-starter-website), [Growth](https://optiverseits.com.np/services/website-development/corporate-growth-website), [Custom Portal](https://optiverseits.com.np/services/website-development/corporate-custom-system)
+- Startups & SaaS: [Starter](https://optiverseits.com.np/services/website-development/startup-starter-website), [Growth](https://optiverseits.com.np/services/website-development/startup-growth-website), [Custom SaaS MVP](https://optiverseits.com.np/services/website-development/startup-custom-system)
+
+## Contact & Location
+
+- Location: Pulchowk - Dhobighat Rd, Jawalakhel, Lalitpur 44700, Nepal (Serving Lalitpur, Kathmandu, Bhaktapur & global clients)
+- Phone / WhatsApp: +977-9803713931, +977-9824790012
+- Email: optiverseitsolution@gmail.com
+- Sitemap: https://optiverseits.com.np/sitemap.xml

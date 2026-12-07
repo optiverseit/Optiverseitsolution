@@ -1,3 +1,4 @@
+import { Phone } from "lucide-react";
 import waveTexture from "../../assets/hero/wave-texture.png";
 
 export default function HeaderStrape() {
@@ -34,10 +35,11 @@ export default function HeaderStrape() {
 
           <a
             href="tel:+9779803713931"
-            aria-label="Call Optiverse IT Solution"
-            className="inline-flex w-full sm:w-auto items-center justify-center rounded-md border-2 border-white bg-transparent px-5 py-2 text-base sm:text-lg font-bold text-white shadow-sm transition hover:bg-white hover:text-[#d97706] active:scale-95"
+            aria-label="Call Optiverse IT Solution now"
+            className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-md border border-green-700/60 bg-green-800 px-6 py-2.5 text-base font-semibold text-white shadow-lg transition hover:bg-green-900 active:scale-95"
           >
-            Call Now...
+            <Phone size={18} />
+            Call Now
           </a>
         </div>
 
