@@ -170,14 +170,6 @@ const websiteSchema = {
   ],
   "description": "Leading IT solutions and digital agency in Nepal offering web development, SEO, digital marketing, video production, graphic designing, and enterprise IT services.",
   "publisher": { "@id": "https://optiverseits.com.np/#business" },
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": "https://optiverseits.com.np/?s={search_term_string}"
-    },
-    "query-input": "required name=search_term_string"
-  },
   "inLanguage": "en-US"
 };
 
