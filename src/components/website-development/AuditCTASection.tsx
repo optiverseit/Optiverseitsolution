@@ -13,14 +13,14 @@ export default function AuditCTASection({ onOpenAuditModal }: AuditCTASectionPro
       <div className="pointer-events-none absolute -left-20 top-1/2 -translate-y-1/2 h-96 w-96 rounded-full bg-emerald-500/15 blur-3xl" />
       <div className="pointer-events-none absolute -right-20 top-1/2 -translate-y-1/2 h-96 w-96 rounded-full bg-amber-500/15 blur-3xl" />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           {/* Left: Strategic Positioning Statement */}
           <div className="lg:col-span-7 space-y-6">
             <h2 className="text-2xl sm:text-3xl lg:text-[2.1rem] font-bold leading-relaxed tracking-tight text-white">
               Optiverse helps Nepali businesses{" "}
-              <span className="text-emerald-400 font-extrabold">launch, attract customers, and grow online</span>
-              —with a website, local SEO, social media, video content, and business systems in one place.
+              <span className="text-emerald-400 font-extrabold">launch, attract customers, and grow online</span>{" "}
+              with a website, local SEO, social media, video content, and business systems in one place.
             </h2>
 
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-medium">

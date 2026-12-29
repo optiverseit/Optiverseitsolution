@@ -75,16 +75,16 @@ export default function SectorGridSection({ onInquireSector }: SectorGridSection
         aria-hidden="true"
       />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="mx-auto max-w-3xl text-center mb-8 space-y-3">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white drop-shadow-sm">
             Specialized Packages for{" "}
-            <span className="text-emerald-400">Every Nepali Sector</span>
+            <span className="text-emerald-400">Every Sector</span>
           </h2>
 
           <p className="text-xs sm:text-sm text-slate-300 font-medium max-w-2xl mx-auto leading-relaxed">
-            Select an industry below to compare its 3 tailored tiers (Starter, Budget-Friendly, and Premium) engineered for local Nepali market demands.
+            Select an industry below to compare its packages.
           </p>
         </div>
 

@@ -272,7 +272,7 @@ export default function Footer() {
           {/* RIGHT: Copyright & Registration */}
           <div className="text-xs sm:text-sm text-white/55 sm:text-right space-y-1">
             <p className="text-white/70 font-medium">
-              Reg. No: 379341/82/83 • PAN: 622486583 • Office of the Company Registrar, Govt. of Nepal
+              Reg. No: 379341/82/83 | PAN: 622486583 | Office of the Company Registrar, Govt. of Nepal
             </p>
             <p className="text-xs text-white/50">
               © 2025 Optiverse I.T. Solution Pvt. Ltd. All rights reserved.

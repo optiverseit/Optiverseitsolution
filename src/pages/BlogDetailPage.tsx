@@ -34,20 +34,20 @@ export default function BlogDetailPage() {
           noindex
         />
         <div className="min-h-[70vh] flex flex-col items-center justify-center px-4 py-20 text-center bg-slate-50">
-        <BookOpen className="h-16 w-16 text-slate-300 mb-4" />
-        <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-          Article Not Found
-        </h1>
-        <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-md">
-          The blog post you are looking for might have been moved or removed.
-        </p>
-        <Link
-          to="/blogs"
-          className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#166534] px-6 py-3 text-sm font-bold text-white shadow-md hover:bg-green-900 transition"
-        >
-          <ArrowLeft size={16} /> Return to All Blogs
-        </Link>
-      </div>
+          <BookOpen className="h-16 w-16 text-slate-300 mb-4" />
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+            Article Not Found
+          </h1>
+          <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-md">
+            The blog post you are looking for might have been moved or removed.
+          </p>
+          <Link
+            to="/blogs"
+            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#166534] px-6 py-3 text-sm font-bold text-white shadow-md hover:bg-green-900 transition"
+          >
+            <ArrowLeft size={16} /> Return to All Blogs
+          </Link>
+        </div>
       </>
     );
   }
@@ -89,9 +89,9 @@ export default function BlogDetailPage() {
 
         {/* ── Article Header ── */}
         <header className="w-full bg-gradient-to-b from-white via-white to-slate-50 pt-10 sm:pt-14 pb-8 sm:pb-12 px-4 sm:px-8 lg:px-12 xl:px-16 border-b border-slate-200/80">
-          <div className="w-full max-w-7xl mx-auto">
+          <div className="w-full max-w-[1440px] mx-auto">
             {/* Visual Breadcrumb for Users & Search Crawlers */}
-            <nav aria-label="Breadcrumb" className="mb-4 sm:mb-6">
+            <nav aria-label="Breadcrumb" className="sr-only">
               <ol className="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs font-semibold text-slate-500">
                 <li>
                   <Link to="/" className="hover:text-green-800 transition">Home</Link>
@@ -137,7 +137,10 @@ export default function BlogDetailPage() {
                 />
                 <div>
                   <p itemProp="name" className="text-sm sm:text-base font-bold text-slate-900">{blog.author.name}</p>
-                  <p className="text-xs text-slate-500">{blog.author.role} • Optiverse IT Solution</p>
+                  <p className="text-xs text-slate-500">
+                    <span className="sr-only">{blog.author.role} • </span>
+                    Optiverse IT Solution
+                  </p>
                 </div>
               </div>
 
@@ -171,7 +174,7 @@ export default function BlogDetailPage() {
         </header>
 
         {/* ── Featured Image ── */}
-        <div className="w-full max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 mt-6 sm:mt-8">
+        <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 mt-6 sm:mt-8">
           <div className="overflow-hidden rounded-3xl shadow-2xl border border-slate-200/80 bg-slate-900 aspect-video max-h-[520px] w-full">
             <img
               src={blog.image}
@@ -184,7 +187,7 @@ export default function BlogDetailPage() {
         </div>
 
         {/* ── Article Body Content ── */}
-        <div itemProp="articleBody" className="w-full max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 py-10 sm:py-16">
+        <div itemProp="articleBody" className="w-full max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 py-10 sm:py-16">
           <div className="w-full space-y-8">
             {/* Introduction */}
             <p className="text-base sm:text-lg lg:text-xl text-slate-800 leading-relaxed font-normal">
@@ -208,8 +211,7 @@ export default function BlogDetailPage() {
 
                 {section.keyPoints && section.keyPoints.length > 0 && (
                   <div className="mt-6 rounded-2xl bg-green-50/80 border border-green-200 p-6 sm:p-8 shadow-sm">
-                    <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-green-900 mb-4 flex items-center gap-2">
-                      <Sparkles size={18} className="text-green-700" />
+                    <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-green-900 mb-4">
                       Key Strategic Takeaways
                     </h3>
                     <ul className="space-y-3">
@@ -227,12 +229,6 @@ export default function BlogDetailPage() {
 
             {/* Conclusion CTA */}
             <div className="mt-12 p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-slate-900 via-slate-900 to-[#166534] text-white shadow-2xl">
-              <span className="text-xs font-extrabold uppercase tracking-widest text-lime-400">
-                Strategic Summary
-              </span>
-              <h2 className="text-xl sm:text-2xl lg:text-3xl font-black text-white mt-2 mb-3">
-                Final Thoughts &amp; Implementation
-              </h2>
               <p className="text-sm sm:text-base lg:text-lg text-slate-200 leading-relaxed max-w-4xl">
                 {blog.content.conclusion}
               </p>
@@ -271,7 +267,7 @@ export default function BlogDetailPage() {
 
         {/* ── Related Articles Section ── */}
         <section className="bg-white border-t border-slate-200 py-14 sm:py-20 px-4 sm:px-8 lg:px-12 xl:px-16">
-          <div className="w-full max-w-7xl mx-auto">
+          <div className="w-full max-w-[1440px] mx-auto">
             <div className="flex items-center justify-between mb-8 sm:mb-12">
               <div>
                 <span className="text-xs font-extrabold uppercase tracking-wider text-green-700">

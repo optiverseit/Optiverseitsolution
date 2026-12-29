@@ -169,7 +169,7 @@ export default function WebsiteDevelopmentPage() {
           aria-hidden="true"
         />
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-12 space-y-3">
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-slate-900">
@@ -203,18 +203,13 @@ export default function WebsiteDevelopmentPage() {
             />
 
             <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-5 text-center md:text-left">
-              <div className="flex flex-col sm:flex-row items-center gap-3.5">
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-500/20 border border-emerald-500/30 text-emerald-400">
-                  <Sparkles size={20} />
-                </div>
-                <div>
-                  <h4 className="text-sm sm:text-base font-bold text-white tracking-tight">
-                    Need a specialized multi-vendor marketplace, hotel ERP, or university portal?
-                  </h4>
-                  <p className="text-xs text-slate-300 mt-0.5">
-                    Our technical architects scope custom database systems, role permissions, and bespoke API workflows.
-                  </p>
-                </div>
+              <div>
+                <h4 className="text-sm sm:text-base font-bold text-white tracking-tight">
+                  Need a specialized multi-vendor marketplace, hotel ERP, or university portal?
+                </h4>
+                <p className="text-xs text-slate-300 mt-0.5">
+                  Our technical architects scope custom database systems, role permissions, and bespoke API workflows.
+                </p>
               </div>
 
               <button
@@ -247,11 +242,8 @@ export default function WebsiteDevelopmentPage() {
 
       {/* Frequently Asked Questions */}
       <section className="bg-white py-16 sm:py-24 border-t border-gray-100">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12 space-y-2">
-            <span className="text-xs font-black uppercase tracking-widest text-[#166534]">
-              Clear Answers
-            </span>
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
             <h2 className="text-3xl font-black text-slate-900">
               Frequently Asked Questions
             </h2>

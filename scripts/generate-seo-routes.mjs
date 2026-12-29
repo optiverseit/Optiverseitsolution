@@ -21,7 +21,65 @@ function escapeHtml(str = "") {
     .replace(/>/g, "&gt;");
 }
 
-function renderRouteHtml({ path: routePath, title, description, keywords, ogType = "website", ogImage = DEFAULT_OG_IMAGE }) {
+function buildSemanticBody({ path: routePath, title, description, extraHtml = "" }) {
+  const cleanHeading = title.split("|")[0].trim();
+  return `<div id="root"><main>
+    <article>
+      <h1>${escapeHtml(cleanHeading)}</h1>
+      <p>${escapeHtml(description)}</p>
+      ${extraHtml}
+      <p>Canonical URL: <a href="${escapeHtml(`${BASE_URL}${routePath}`)}">${escapeHtml(`${BASE_URL}${routePath}`)}</a></p>
+    </article>
+    <nav aria-label="Primary Navigation">
+      <a href="/">Home</a>
+      <a href="/about">About Optiverse IT Solution</a>
+      <a href="/services/website-development">Website Development Packages</a>
+      <a href="/services/digital-marketing">Digital Marketing &amp; Ads</a>
+      <a href="/services/social-media-management">Social Media Management</a>
+      <a href="/work-process">Work Process</a>
+      <a href="/blogs">Blogs &amp; SEO Guides</a>
+      <a href="/connect-with-us">Connect With Us</a>
+    </nav>
+  </main></div>`;
+}
+
+function buildBreadcrumbSchema(routePath, title) {
+  const parts = routePath.split("/").filter(Boolean);
+  const itemListElement = [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: `${BASE_URL}/`,
+    },
+  ];
+  let acc = "";
+  parts.forEach((seg, idx) => {
+    acc += `/${seg}`;
+    const isLast = idx === parts.length - 1;
+    itemListElement.push({
+      "@type": "ListItem",
+      position: idx + 2,
+      name: isLast ? title.split("|")[0].trim() : seg.replace(/-/g, " "),
+      item: `${BASE_URL}${acc}`,
+    });
+  });
+  return JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement,
+  });
+}
+
+function renderRouteHtml({
+  path: routePath,
+  title,
+  description,
+  keywords,
+  ogType = "website",
+  ogImage = DEFAULT_OG_IMAGE,
+  extraHtml = "",
+}) {
   const canonical = `${BASE_URL}${routePath}`;
   let html = baseHtml;
 
@@ -83,6 +141,16 @@ function renderRouteHtml({ path: routePath, title, description, keywords, ogType
   html = html.replace(
     /<meta name="twitter:image" content="[^"]*"\s*\/>/,
     `<meta name="twitter:image" content="${escapeHtml(ogImage)}" />`
+  );
+
+  // Inject BreadcrumbList structured data into static HTML head
+  const breadcrumbTag = `<script type="application/ld+json">${buildBreadcrumbSchema(routePath, title)}</script>`;
+  html = html.replace("</head>", `    ${breadcrumbTag}\n  </head>`);
+
+  // Inject semantic HTML fallback inside <div id="root"> so crawlers see real content pre-hydration
+  html = html.replace(
+    /<div id="root"><\/div>/,
+    buildSemanticBody({ path: routePath, title, description, extraHtml })
   );
 
   const outDir = path.join(DIST_DIR, routePath.replace(/^\//, ""));
@@ -204,7 +272,30 @@ const corePackages = extractPackages(path.resolve("src/data/websitePackagesData.
 const domainPackages = extractPackages(path.resolve("src/data/domainPackagesData.ts"));
 const blogRoutes = extractBlogs(path.resolve("src/data/blogsData.ts"));
 
-const allRoutes = [...staticRoutes, ...corePackages, ...domainPackages, ...blogRoutes];
+const packageDirectoryLinks = [...corePackages, ...domainPackages]
+  .map((p) => `<a href="${escapeHtml(p.path)}">${escapeHtml(p.title.split("|")[0].trim())}</a>`)
+  .join(" | ");
+
+const blogDirectoryLinks = blogRoutes
+  .map((b) => `<a href="${escapeHtml(b.path)}">${escapeHtml(b.title.split("|")[0].trim())}</a>`)
+  .join(" | ");
+
+const allRoutes = [...staticRoutes, ...corePackages, ...domainPackages, ...blogRoutes].map((route) => {
+  if (route.path === "/services/website-development" || route.path.startsWith("/services/website-development/")) {
+    return {
+      ...route,
+      extraHtml: `<section aria-label="Website Packages Directory"><h2>All Website Development Packages</h2><p>${packageDirectoryLinks}</p></section>`,
+    };
+  }
+  if (route.path === "/blogs" || route.path.startsWith("/blogs/")) {
+    return {
+      ...route,
+      extraHtml: `<section aria-label="All Blog Articles"><h2>Latest SEO &amp; Digital Growth Guides</h2><p>${blogDirectoryLinks}</p></section>`,
+    };
+  }
+  return route;
+});
+
 allRoutes.forEach(renderRouteHtml);
 
 console.log(

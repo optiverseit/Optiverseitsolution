@@ -31,7 +31,7 @@ export default function WhyOptiverseSection() {
       />
 
       {/* Content */}
-      <div className="relative z-10 mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8 lg:pb-16">
+      <div className="relative z-10 mx-auto max-w-[1440px] px-4 pb-12 sm:px-6 lg:px-8 lg:pb-16">
         {/* Top Heading */}
         <div className="mx-auto max-w-4xl text-center">
           <h2 className="text-3xl font-extrabold tracking-tight text-[#071c54] sm:text-4xl lg:text-5xl">
@@ -90,7 +90,7 @@ export default function WhyOptiverseSection() {
         />
       </div>
 
-      <div className="relative z-10 mx-auto mt-8 max-w-7xl px-4 pb-6 sm:mt-12 sm:px-6 lg:px-8 lg:pb-10">
+      <div className="relative z-10 mx-auto mt-8 max-w-[1440px] px-4 pb-6 sm:mt-12 sm:px-6 lg:px-8 lg:pb-10">
         {/* Second Row: LEFT IMAGE / RIGHT TEXT */}
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           {/* Left Image */}

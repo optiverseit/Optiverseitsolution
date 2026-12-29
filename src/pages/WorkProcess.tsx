@@ -123,7 +123,7 @@ export default function WorkProcess() {
       >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(34,197,94,0.22),transparent_32%),radial-gradient(circle_at_80%_70%,rgba(20,184,166,0.16),transparent_34%)]" />
 
-      <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-20 max-w-3xl text-center">
           <p className="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-green-400">
             How We Work

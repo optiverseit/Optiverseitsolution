@@ -90,7 +90,7 @@ export default function MainNavbar() {
 
   return (
     <div ref={navRef} className="relative w-full bg-green-800 shadow-sm">
-      <div className="relative z-50 mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
+      <div className="relative z-50 mx-auto flex h-16 max-w-[1440px] items-center justify-between px-4">
         <Link to="/" onClick={closeAll} className="flex items-center" aria-label="Optiverse IT Solution Home">
           <img src={logo} alt="Optiverse IT Solution Pvt. Ltd. - Nepal Logo" width={180} height={56} className="h-14 w-auto object-contain sm:h-16" />
         </Link>

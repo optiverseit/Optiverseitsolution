@@ -41,18 +41,18 @@ export default function MarketFitSectorSection() {
       {/* Background glow effects */}
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(22,101,52,0.35),transparent_40%),radial-gradient(circle_at_80%_80%,rgba(14,165,233,0.18),transparent_40%)]" />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
         <div className="mx-auto max-w-3xl text-center mb-12 sm:mb-16 space-y-3">
 
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white">
-            Engineered for Nepali{" "}
-            <span className="text-emerald-400">Buying Patterns</span>
+            Industry-Specific{" "}
+            <span className="text-emerald-400">Website Packages</span>
           </h2>
 
           <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-medium">
-            Nepali SMEs don't need generic brochure websites. They need lead engines built for WhatsApp & Viber culture, local payment gateways, Google Maps search, and viral video reels.
+            See how Optiverse tailors our Starter, Growth + SEO, and Custom System packages for your exact business sector, with built-in booking workflows, WhatsApp inquiries, eSewa/Khalti payments, and local SEO.
           </p>
         </div>
 

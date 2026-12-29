@@ -439,7 +439,7 @@ export default function About() {
       <section aria-label="About Optiverse IT Solution" className="relative overflow-hidden bg-white">
         <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#166534] via-emerald-400 to-[#166534]" />
 
-        <div className="max-w-6xl mx-auto px-6 pt-16 pb-16 grid lg:grid-cols-2 gap-10 items-start">
+        <div className="max-w-[1440px] mx-auto px-6 pt-16 pb-16 grid lg:grid-cols-2 gap-10 items-start">
           {/* Left */}
           <div className="pt-4">
             <div className="sr-only">
@@ -449,10 +449,7 @@ export default function About() {
             <h1 className="text-3xl sm:text-4xl lg:text-[50px] font-extrabold leading-[1.15] text-gray-900 mb-6">
               Nepal's Trusted IT Partner <br />
               The team that <br />
-              <span className="relative inline-block">
-                <span className="relative z-10 text-[#166534]">actually shows up</span>
-                <span className="absolute bottom-1 left-0 right-0 h-3 bg-green-100 -z-0 rounded" />
-              </span>
+              <span className="text-[#166534]">actually shows up</span>
               <br />for your business.
             </h1>
 
@@ -520,7 +517,7 @@ export default function About() {
         <div className="absolute top-10 right-1/4 w-96 h-96 bg-green-100/30 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-10 left-1/4 w-96 h-96 bg-emerald-100/20 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="max-w-6xl mx-auto px-6 relative z-10">
+        <div className="max-w-[1440px] mx-auto px-6 relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <h2 className="text-4xl sm:text-5xl font-extrabold text-[#071c54] tracking-tight">
               Complete IT &amp; Digital Services in Nepal
@@ -599,66 +596,26 @@ export default function About() {
 
       {/* ════ GROWING NEPAL'S TECH TALENT ════ */}
       <section className="bg-[#0d1a0d] text-white py-20">
-        <div className="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold mt-0 mb-5 leading-tight text-white">
-              We invest in the next generation - not just our bottom line
-            </h2>
-            <p className="text-gray-300 text-[15px] leading-relaxed mb-4">
-              Since 2025, we have taken on interns from universities across Nepal and
-              treated them like junior team members from day one, real projects, real
-              deadlines, real code reviews. Not a coffee-fetching programme.
-            </p>
-            <p className="text-gray-300 text-[15px] leading-relaxed">
-              Several of our best full-time developers started as interns here. Building
-              a strong tech ecosystem in Nepal means investing in the people who will
-              build it.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            {[
-              {
-                name: "Sushil Thapa",
-                role: "Intern → Full-Stack Developer",
-                quote: "I expected to be handed mockup tasks. Instead I was debugging live APIs by week two. Terrifying — and exactly what I needed.",
-              },
-              {
-                name: "Priya Shrestha",
-                role: "Intern → UI/UX Designer",
-                quote: "The team reviewed my designs the same way they'd review a senior's. No sugarcoating, lots of learning.",
-              },
-              {
-                name: "Bikram Rai",
-                role: "Intern → SEO Specialist",
-                quote: "Six months here gave me more practical experience than two years of coursework. That's not an exaggeration.",
-              },
-            ].map((t, i) => (
-              <div
-                key={i}
-                className="bg-white/5 border border-white/10 hover:border-green-500 rounded-2xl p-5 transition-colors duration-200"
-              >
-                <p className="text-gray-300 text-[13px] italic leading-relaxed mb-4">
-                  "{t.quote}"
-                </p>
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-full bg-green-800 flex items-center justify-center text-green-300 font-bold text-sm">
-                    {t.name[0]}
-                  </div>
-                  <div>
-                    <p className="text-white text-[13px] font-semibold">{t.name}</p>
-                    <p className="text-gray-500 text-xs">{t.role}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <h2 className="text-3xl sm:text-4xl font-extrabold mt-0 mb-5 leading-tight text-white">
+            We invest in the next generation - not just our bottom line
+          </h2>
+          <p className="text-gray-300 text-[15px] leading-relaxed mb-4">
+            Since 2025, we have taken on interns from universities across Nepal and
+            treated them like junior team members from day one, real projects, real
+            deadlines, real code reviews. Not a coffee-fetching programme.
+          </p>
+          <p className="text-gray-300 text-[15px] leading-relaxed">
+            Several of our best full-time developers started as interns here. Building
+            a strong tech ecosystem in Nepal means investing in the people who will
+            build it.
+          </p>
         </div>
       </section>
 
       {/* ════ WHO WE ARE — Promise cards ════ */}
       <section className="bg-[#f8faf8] py-20">
-        <div className="max-w-6xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-6">
           <div className="grid lg:grid-cols-[1fr_1.1fr] gap-14 items-center">
             <div>
               <span className="text-xs uppercase tracking-widest text-green-600 font-semibold block mb-4">
@@ -743,7 +700,7 @@ export default function About() {
       </section>
 
       {/* ════ SERVICE STANDARDS & CORE VALUES ════ */}
-      <section className="max-w-6xl mx-auto px-6 py-24">
+      <section className="max-w-[1440px] mx-auto px-6 py-24">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#071c54] mt-1 tracking-tight">
             Cross-Disciplinary Excellence Built for Tangible Growth
@@ -803,7 +760,7 @@ export default function About() {
         <div className="absolute top-1/2 left-0 w-96 h-96 bg-green-100/30 rounded-full blur-3xl pointer-events-none -translate-y-1/2" />
         <div className="absolute bottom-10 right-0 w-80 h-80 bg-blue-100/20 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="max-w-6xl mx-auto px-6 relative z-10">
+        <div className="max-w-[1440px] mx-auto px-6 relative z-10">
           <div className="grid lg:grid-cols-[1.35fr_1fr] gap-12 lg:gap-16 items-start">
             {/* Left Column: Interactive Accordion */}
             <div>

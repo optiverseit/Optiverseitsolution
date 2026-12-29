@@ -18,7 +18,7 @@ export default function NepalPaymentSection() {
 
   return (
     <section className="bg-slate-50 py-16 sm:py-24 border-t border-b border-gray-200">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
         <div className="mx-auto max-w-3xl text-center mb-12 sm:mb-16 space-y-3">
 
@@ -126,18 +126,13 @@ export default function NepalPaymentSection() {
 
           {/* Maintenance & VAT Info Strip */}
           <div className="mt-8 rounded-2xl bg-amber-500/10 border border-amber-500/30 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="flex items-start sm:items-center gap-3.5">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-amber-500 text-white shadow">
-                <Percent size={22} />
-              </div>
-              <div>
-                <h4 className="text-sm sm:text-base font-bold text-slate-900">
-                  5% to 10% Quarterly & Annual Maintenance Savings
-                </h4>
-                <p className="text-xs text-slate-600 mt-0.5">
-                  {selectedPkg.paymentStructure.maintenanceNote} Save up to 10% by opting for quarterly or annual advance billing.
-                </p>
-              </div>
+            <div>
+              <h4 className="text-sm sm:text-base font-bold text-slate-900">
+                5% to 10% Quarterly & Annual Maintenance Savings
+              </h4>
+              <p className="text-xs text-slate-600 mt-0.5">
+                {selectedPkg.paymentStructure.maintenanceNote} Save up to 10% by opting for quarterly or annual advance billing.
+              </p>
             </div>
           </div>
         </div>

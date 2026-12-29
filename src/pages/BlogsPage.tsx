@@ -26,6 +26,7 @@ export default function BlogsPage() {
 
   const categories = [
     "All",
+    "AI & Technology",
     "Web Development",
     "SEO",
     "Digital Marketing",
@@ -87,7 +88,7 @@ export default function BlogsPage() {
           }}
         />
 
-        <div className="relative z-10 max-w-7xl mx-auto text-left sm:pl-3 lg:pl-5 xl:pl-6">
+        <div className="relative z-10 max-w-[1440px] mx-auto text-left sm:pl-3 lg:pl-5 xl:pl-6">
           {/* Headline */}
           <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight max-w-2xl sm:max-w-3xl">
             Knowledge to Grow Your{" "}
@@ -160,7 +161,7 @@ export default function BlogsPage() {
 
       {/* ── Main Content Area ── */}
       <section className="bg-slate-50 py-8 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-[1440px] mx-auto">
           {/* Category Filter Pills (Edge-to-edge scroll on mobile) */}
           <div className="flex items-center gap-2 overflow-x-auto pb-3 sm:pb-4 no-scrollbar mb-6 sm:mb-12 -mx-4 px-4 sm:mx-0 sm:px-0">
             {categories.map((category) => (
@@ -237,9 +238,6 @@ export default function BlogsPage() {
                         <div className="text-left">
                           <p className="text-xs font-bold text-slate-900">
                             {featuredBlog.author.name}
-                          </p>
-                          <p className="text-[10px] sm:text-[11px] text-slate-400">
-                            {featuredBlog.author.role}
                           </p>
                         </div>
                       </div>

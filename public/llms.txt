@@ -8,7 +8,8 @@
 - [About Us](https://optiverseits.com.np/about): Company background, mission, Lalitpur office details, and team capabilities.
 - [Work Process](https://optiverseits.com.np/work-process): Agile discovery, UI/UX prototyping, engineering, QA, and launch workflow.
 - [Connect With Us](https://optiverseits.com.np/connect-with-us): Book a free consultation, request a quote, or contact via phone/WhatsApp.
-- [Blogs & Insights](https://optiverseits.com.np/blogs): Practical guides on website cost in Nepal, SEO strategies, Meta Ads ROI, branding, and video marketing.
+- [Blogs & Insights](https://optiverseits.com.np/blogs): Practical guides on AI automation in Nepal, website cost in Nepal, SEO strategies, Meta Ads ROI, branding, and video marketing.
+  - [AI Automation for Customer Enquiries, Follow-Ups & Lead Management in Nepal](https://optiverseits.com.np/blogs/ai-automation-customer-enquiries-follow-ups-lead-management-nepal)
 
 ## Services & Packages
 

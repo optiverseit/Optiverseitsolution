@@ -42,11 +42,8 @@ export default function PackageComparisonTable() {
 
   return (
     <section className="bg-white py-16 sm:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center mb-10 space-y-3">
-          <span className="text-xs font-black uppercase tracking-widest text-[#166534]">
-            Transparent Comparison
-          </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
             Detailed Package Feature Matrix
           </h2>

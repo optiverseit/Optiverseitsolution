@@ -21,9 +21,7 @@ import {
 import SEOHead from "../components/seo/SEOHead";
 import Footer from "../components/hero/Footer";
 import WebsiteDevHeader from "../components/website-development/WebsiteDevHeader";
-import SectorAdaptationTabs from "../components/website-development/SectorAdaptationTabs";
 import PackageInquiryModal from "../components/website-development/PackageInquiryModal";
-import PackageCrossLinks from "../components/website-development/PackageCrossLinks";
 import ClinicAppointmentBookingDemo from "../components/website-development/ClinicAppointmentBookingDemo";
 import { coreWebsitePackages, websitePackages, type WebsitePackage } from "../data/websitePackagesData";
 
@@ -146,76 +144,26 @@ export default function WebsitePackageDetailPage() {
         ]}
       />
 
-      {/* User's Exact Header Design */}
+      {/* Header */}
       <WebsiteDevHeader
         title="Website Development"
         badgeText="Website Packages"
         packageTitle={pkg.name}
         packageTier={pkg.tier}
+        tagline={pkg.tagline}
+        timeline={pkg.timeline.split("after")[0].trim()}
         startingPrice={pkg.startingPrice}
         priceSubtext={pkg.priceSubtext}
         showBackButton={false}
+        onRequestPackage={() => {
+          setIsAuditModal(false);
+          setIsModalOpen(true);
+        }}
       />
-
-      {/* Package Quick Switcher Bar */}
-      <div className="bg-white border-b border-gray-200 sticky top-16 z-30 shadow-xs">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between py-3 overflow-x-auto [scrollbar-width:none]">
-            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-              <span className="text-xs font-extrabold uppercase tracking-wider text-slate-400 mr-1 hidden sm:inline">
-                {pkg.id.includes("-") && !coreWebsitePackages.some((p) => p.id === pkg.id)
-                  ? "Sector Tiers:"
-                  : "Packages:"}
-              </span>
-              {domainGroupPackages.map((item) => (
-                <Link
-                  key={item.id}
-                  to={`/services/website-development/${item.id}`}
-                  className={`flex items-center gap-2 rounded-xl px-3 sm:px-4 py-2 text-xs font-bold transition whitespace-nowrap ${
-                    item.id === pkg.id
-                      ? "bg-[#166534] text-white shadow-sm"
-                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
-                  }`}
-                >
-                  <span>{item.name}</span>
-                  <span
-                    className={`rounded px-1.5 py-0.5 text-[10px] ${
-                      item.id === pkg.id ? "bg-green-900/60 text-green-100" : "bg-slate-200 text-slate-600"
-                    }`}
-                  >
-                    {item.startingPrice}
-                  </span>
-                </Link>
-              ))}
-              <Link
-                to="/services/website-development#sectors-section"
-                className="hidden sm:inline-flex items-center gap-1 rounded-xl px-3 py-2 text-xs font-bold text-slate-600 bg-slate-100 hover:bg-slate-200 hover:text-[#166534] transition whitespace-nowrap"
-              >
-                <span>All Sectors</span>
-                <ArrowRight size={12} />
-              </Link>
-            </div>
-
-            <div className="shrink-0 pl-4">
-              <button
-                type="button"
-                onClick={() => {
-                  setIsAuditModal(false);
-                  setIsModalOpen(true);
-                }}
-                className="hidden md:inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800 transition shadow"
-              >
-                <span>Get Started with {pkg.name.split(" ")[0]}</span>
-                <ArrowRight size={13} />
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
 
       {/* Main Details Body */}
       <div className="bg-slate-50 py-12 sm:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             {/* Left 8 Cols: Comprehensive Deliverables */}
             <div className="lg:col-span-8 space-y-10">
@@ -342,11 +290,10 @@ export default function WebsitePackageDetailPage() {
                     {pkg.ongoingOptions.map((opt, oIdx) => (
                       <div
                         key={oIdx}
-                        className={`rounded-2xl border p-5 flex flex-col justify-between transition ${
-                          opt.isPopular
-                            ? "border-[#166534] bg-white shadow-lg ring-2 ring-emerald-500/30"
-                            : "border-gray-200 bg-white"
-                        }`}
+                        className={`rounded-2xl border p-5 flex flex-col justify-between transition ${opt.isPopular
+                          ? "border-[#166534] bg-white shadow-lg ring-2 ring-emerald-500/30"
+                          : "border-gray-200 bg-white"
+                          }`}
                       >
                         <div>
                           {opt.isPopular && (
@@ -422,12 +369,6 @@ export default function WebsitePackageDetailPage() {
                   />
                 </div>
               )}
-
-              {/* Sector Specific Adaptations */}
-              <SectorAdaptationTabs
-                adaptations={pkg.sectorAdaptations}
-                packageName={pkg.name}
-              />
 
               {/* Strategic Value: Why this works in Nepal */}
               <div className="rounded-3xl bg-slate-900 text-white p-6 sm:p-8 space-y-3">
@@ -604,17 +545,6 @@ export default function WebsitePackageDetailPage() {
                 </div>
               </div>
             </div>
-          </div>
-
-          {/* Full-Width Cross-Package Backlinks by User Interest */}
-          <div id="other-packages">
-            <PackageCrossLinks
-              currentPkg={pkg}
-              onOpenAudit={() => {
-                setIsAuditModal(true);
-                setIsModalOpen(true);
-              }}
-            />
           </div>
         </div>
       </div>

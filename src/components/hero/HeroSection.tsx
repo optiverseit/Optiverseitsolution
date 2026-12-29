@@ -71,7 +71,7 @@ export default function HeroSection() {
         </div>
       ))}
 
-      <div className="relative z-10 mx-auto flex h-full max-w-7xl items-center px-4 py-16 sm:px-6 sm:pt-12 sm:pb-8 lg:px-8 lg:pt-14">
+      <div className="relative z-10 mx-auto flex h-full max-w-[1440px] items-center px-4 py-16 sm:px-6 sm:pt-12 sm:pb-8 lg:px-8 lg:pt-14">
         <div className="max-w-4xl text-white">
           {/* SEO Screen-Reader Landmark (Visually Hidden) */}
           <span className="sr-only">Optiverse IT Solution Pvt. Ltd. (OptiverseIT)</span>

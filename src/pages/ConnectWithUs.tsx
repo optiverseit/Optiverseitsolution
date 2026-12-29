@@ -50,7 +50,7 @@ export default function ConnectWithUs() {
         />
         <div className="pointer-events-none absolute inset-0 bg-black/20" />
 
-        <div className="relative z-10 max-w-6xl mx-auto">
+        <div className="relative z-10 max-w-[1440px] mx-auto">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
 
             {/* LEFT — Heading */}

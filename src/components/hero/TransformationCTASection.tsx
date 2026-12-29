@@ -6,7 +6,6 @@ import {
   ArrowRight,
   User,
   Briefcase,
-  Sparkles,
   Clock,
   ChevronDown,
 } from "lucide-react";
@@ -44,11 +43,7 @@ export default function TransformationCTASection() {
         <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Left */}
           <div className="lg:col-span-6">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-bold uppercase tracking-wider text-amber-100 backdrop-blur-sm">
-              <Sparkles size={13} /> Free Strategy Session
-            </span>
-
-            <h2 className="mt-3 text-2xl font-black leading-tight text-white sm:text-4xl">
+            <h2 className="text-2xl font-black leading-tight text-white sm:text-4xl">
               Start Your Transformation from Today
             </h2>
 

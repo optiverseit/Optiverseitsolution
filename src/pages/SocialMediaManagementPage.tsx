@@ -141,7 +141,7 @@ export default function SocialMediaManagementPage() {
           aria-hidden="true"
         />
 
-        <div className="relative z-10 mx-auto max-w-7xl">
+        <div className="relative z-10 mx-auto max-w-[1440px]">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7">
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
@@ -201,7 +201,7 @@ export default function SocialMediaManagementPage() {
 
       {/* ══════════════ SMM PACKAGES SECTION ══════════════ */}
       <section id="smm-packages" className="scroll-mt-24 bg-[#f8fafc] py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-[1440px]">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div>
               <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900">
@@ -305,7 +305,7 @@ export default function SocialMediaManagementPage() {
 
       {/* ══════════════ PLATFORM OPTIMIZATION SECTION ══════════════ */}
       <section className="bg-white py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-[1440px]">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-3xl sm:text-4xl font-black text-slate-900">
               How We Optimize Every Social &amp; Local Channel
@@ -349,7 +349,7 @@ export default function SocialMediaManagementPage() {
 
       {/* ══════════════ GBP IMPORTANCE SECTION ══════════════ */}
       <section className="bg-gradient-to-b from-[#041b11] to-[#071c54] py-16 sm:py-20 px-4 sm:px-6 lg:px-8 text-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-[1440px]">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8 mb-10">
             <div className="max-w-2xl">
               <h2 className="text-3xl sm:text-4xl font-black">

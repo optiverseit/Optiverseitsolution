@@ -1,6 +1,54 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/process",
+      "destination": "/work-process",
+      "permanent": true
+    },
+    {
+      "source": "/introduction",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/connect-with-us",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/blogs/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/website-development",
+      "destination": "/services/website-development",
+      "permanent": true
+    },
+    {
+      "source": "/website-development/:packageId",
+      "destination": "/services/website-development/:packageId",
+      "permanent": true
+    },
+    {
+      "source": "/digital-marketing",
+      "destination": "/services/digital-marketing",
+      "permanent": true
+    },
+    {
+      "source": "/social-media-management",
+      "destination": "/services/social-media-management",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",

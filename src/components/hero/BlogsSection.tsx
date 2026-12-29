@@ -50,7 +50,7 @@ export default function BlogsSection() {
         </svg>
       </div>
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         {/* heading */}
         <div className="text-center">
           <div className="mb-4 flex items-center justify-center gap-3 sm:gap-4">

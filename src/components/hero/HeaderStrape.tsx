@@ -14,7 +14,7 @@ export default function HeaderStrape() {
       {/* Darkening tint to restore depth and text contrast */}
       <div className="pointer-events-none absolute inset-0 bg-black/25" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+      <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
         
         {/* LEFT */}
         <div className="max-w-xl text-center md:text-left">

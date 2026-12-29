@@ -147,7 +147,7 @@ export default function DigitalMarketingPage() {
           aria-hidden="true"
         />
 
-        <div className="relative z-10 mx-auto max-w-7xl">
+        <div className="relative z-10 mx-auto max-w-[1440px]">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7">
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
@@ -214,7 +214,7 @@ export default function DigitalMarketingPage() {
 
       {/* ══════════════ PACKAGES SECTION ══════════════ */}
       <section id="dm-packages" className="scroll-mt-24 bg-[#f8fafc] py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-[1440px]">
           <div className="text-center max-w-3xl mx-auto mb-10">
             <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900">
               Choose Your Growth &amp; Marketing Package
@@ -338,7 +338,7 @@ export default function DigitalMarketingPage() {
 
       {/* ══════════════ 15-COMPETITOR ANALYSIS MATRIX ══════════════ */}
       <section className="bg-white py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-[1440px]">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-3xl sm:text-4xl font-black text-slate-900">
               Why Businesses Choose Optiverse Over Other Agencies
@@ -377,7 +377,7 @@ export default function DigitalMarketingPage() {
 
       {/* ══════════════ DEDICATED GOOGLE BUSINESS PROFILE (GBP) SECTION ══════════════ */}
       <section id="gbp-local-seo" className="scroll-mt-24 bg-gradient-to-b from-[#041b11] to-[#071c54] py-16 sm:py-24 px-4 sm:px-6 lg:px-8 text-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-[1440px]">
           <div className="grid lg:grid-cols-12 gap-10 items-center mb-14">
             <div className="lg:col-span-7">
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight">
@@ -452,7 +452,7 @@ export default function DigitalMarketingPage() {
 
       {/* ══════════════ FAQ SECTION ══════════════ */}
       <section className="bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-[1440px]">
           <h2 className="text-2xl sm:text-3xl font-black text-center text-slate-900 mb-8">
             Digital Marketing &amp; GBP FAQs
           </h2>

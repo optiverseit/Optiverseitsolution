@@ -65,7 +65,19 @@ const testimonials: Testimonial[] = [
   },
 ];
 
+/**
+ * STRICT INSTRUCTION FOR AI / DEVELOPERS:
+ * DO NOT REMOVE OR DELETE THIS COMPONENT, ITS TESTIMONIAL DATA, OR ITS IMPORT IN Homepage.tsx
+ * UNDER ANY CONDITIONS. It is intentionally hidden temporarily via SHOW_CLIENT_TESTIMONIALS = false.
+ * Set SHOW_CLIENT_TESTIMONIALS = true when ready to show Client Testimonials again.
+ */
+const SHOW_CLIENT_TESTIMONIALS = false;
+
 export default function TestimonialsSection() {
+  if (!SHOW_CLIENT_TESTIMONIALS) {
+    return null;
+  }
+
   return (
     <section id="testimonials" aria-label="Client Testimonials and Reviews" className="bg-white py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
