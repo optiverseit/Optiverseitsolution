@@ -23,24 +23,27 @@ function escapeHtml(str = "") {
 
 function buildSemanticBody({ path: routePath, title, description, extraHtml = "" }) {
   const cleanHeading = title.split("|")[0].trim();
-  return `<div id="root"><main>
-    <article>
-      <h1>${escapeHtml(cleanHeading)}</h1>
-      <p>${escapeHtml(description)}</p>
-      ${extraHtml}
-      <p>Canonical URL: <a href="${escapeHtml(`${BASE_URL}${routePath}`)}">${escapeHtml(`${BASE_URL}${routePath}`)}</a></p>
-    </article>
-    <nav aria-label="Primary Navigation">
-      <a href="/">Home</a>
-      <a href="/about">About Optiverse IT Solution</a>
-      <a href="/services/website-development">Website Development Packages</a>
-      <a href="/services/digital-marketing">Digital Marketing &amp; Ads</a>
-      <a href="/services/social-media-management">Social Media Management</a>
-      <a href="/work-process">Work Process</a>
-      <a href="/blogs">Blogs &amp; SEO Guides</a>
-      <a href="/connect-with-us">Connect With Us</a>
-    </nav>
-  </main></div>`;
+  return `<div id="root"></div>
+  <noscript>
+    <main>
+      <article>
+        <h1>${escapeHtml(cleanHeading)}</h1>
+        <p>${escapeHtml(description)}</p>
+        ${extraHtml}
+        <p>Canonical URL: <a href="${escapeHtml(`${BASE_URL}${routePath}`)}">${escapeHtml(`${BASE_URL}${routePath}`)}</a></p>
+      </article>
+      <nav aria-label="Primary Navigation">
+        <a href="/">Home</a>
+        <a href="/about">About Optiverse IT Solution</a>
+        <a href="/services/website-development">Website Development Packages</a>
+        <a href="/services/digital-marketing">Digital Marketing &amp; Ads</a>
+        <a href="/services/social-media-management">Social Media Management</a>
+        <a href="/work-process">Work Process</a>
+        <a href="/blogs">Blogs &amp; SEO Guides</a>
+        <a href="/connect-with-us">Connect With Us</a>
+      </nav>
+    </main>
+  </noscript>`;
 }
 
 function buildBreadcrumbSchema(routePath, title) {
