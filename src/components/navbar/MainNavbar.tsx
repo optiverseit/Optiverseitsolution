@@ -267,7 +267,7 @@ export default function MainNavbar() {
           <a href="https://np.linkedin.com/company/optiverse-it-solution" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="flex h-6 w-6 items-center justify-center rounded-full bg-[#166534] text-white hover:bg-[#14532d] transition">
             <svg className="h-3 w-3 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" /></svg>
           </a>
-          <a href="#" aria-label="TikTok" className="flex h-6 w-6 items-center justify-center rounded-full bg-[#166534] text-white hover:bg-[#14532d] transition">
+          <a href="https://www.tiktok.com/@optiverseits?_r=1&_t=ZS-9CWXysC2HxN" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="flex h-6 w-6 items-center justify-center rounded-full bg-[#166534] text-white hover:bg-[#14532d] transition">
             <svg className="h-3 w-3 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.35 0 .69.06 1 .17V9.01a6.35 6.35 0 0 0-1-.08 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.75a8.18 8.18 0 0 0 4.76 1.52v-3.45c-.35 0-.71-.04-1.05-.13z" /></svg>
           </a>
         </div>
@@ -421,7 +421,9 @@ export default function MainNavbar() {
                   </svg>
                 </a>
                 <a
-                  href="#"
+                  href="https://www.tiktok.com/@optiverseits?_r=1&_t=ZS-9CWXysC2HxN"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label="TikTok"
                   className="flex h-7 w-7 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20 transition"
                 >

@@ -6,9 +6,6 @@ import {
   MapPin,
   TrendingUp,
   Video,
-  Calendar,
-  Hash,
-  MessageSquare,
   ArrowRight,
   BarChart3,
   ShieldCheck,
@@ -176,25 +173,6 @@ export default function SocialMediaManagementPage() {
             <div className="lg:col-span-5 flex justify-center">
               <SmmHeroVisual />
             </div>
-          </div>
-
-          {/* Key Pillars Strip */}
-          <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
-            {[
-              { icon: Calendar, label: "Structured Content Calendar", sub: "Consistent weekly & festival posts" },
-              { icon: Video, label: "Reels Shoot & Edit", sub: "Compulsory reels in Standard & Premium" },
-              { icon: Hash, label: "Hashtag & Trend Research", sub: "Targeted Nepal & niche reach" },
-              { icon: MessageSquare, label: "Profile & GBP Sync", sub: "Optimized bios, CTAs & Maps" },
-            ].map((item) => (
-              <div
-                key={item.label}
-                className="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm"
-              >
-                <item.icon size={20} className="text-emerald-400 mb-2" />
-                <p className="text-sm font-bold text-white">{item.label}</p>
-                <p className="text-xs text-slate-400 mt-0.5">{item.sub}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>

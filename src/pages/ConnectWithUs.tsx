@@ -42,7 +42,7 @@ export default function ConnectWithUs() {
         structuredData={contactPageSchema}
       />
       {/* ── Page Hero Banner ── */}
-      <section className="relative overflow-hidden bg-[#071c54] py-12 sm:py-16 px-6">
+      <section className="relative overflow-hidden bg-[#071c54] py-10 sm:py-12 px-6">
         {/* Wave texture overlay */}
         <div
           className="pointer-events-none absolute inset-0 opacity-20 mix-blend-overlay bg-cover bg-center"
@@ -50,7 +50,7 @@ export default function ConnectWithUs() {
         />
         <div className="pointer-events-none absolute inset-0 bg-black/20" />
 
-        <div className="relative z-10 max-w-[1440px] mx-auto">
+        <div className="relative z-10 max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
 
             {/* LEFT — Heading */}

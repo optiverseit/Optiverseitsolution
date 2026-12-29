@@ -6,9 +6,6 @@ import {
   Check,
   MapPin,
   TrendingUp,
-  ShieldCheck,
-  Target,
-  BarChart3,
   ArrowRight,
   CheckCircle2,
   XCircle,
@@ -189,25 +186,6 @@ export default function DigitalMarketingPage() {
             <div className="lg:col-span-5 flex justify-center">
               <DigitalMarketingHeroVisual />
             </div>
-          </div>
-
-          {/* Trust Strip */}
-          <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
-            {[
-              { icon: Target, label: "Targeted Meta & Google Ads", sub: "Reach high-intent local buyers" },
-              { icon: MapPin, label: "Google Business Profile", sub: "Rank higher on Google Maps" },
-              { icon: ShieldCheck, label: "100% Transparent Ad Spend", sub: "Full ownership of your ad account" },
-              { icon: BarChart3, label: "Monthly ROI & Lead Reports", sub: "Clear tracking of calls & inquiries" },
-            ].map((item) => (
-              <div
-                key={item.label}
-                className="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm"
-              >
-                <item.icon size={20} className="text-emerald-400 mb-2" />
-                <p className="text-sm font-bold text-white">{item.label}</p>
-                <p className="text-xs text-slate-400 mt-0.5">{item.sub}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>

@@ -259,7 +259,9 @@ export default function Footer() {
               </svg>
             </a>
             <a
-              href="#"
+              href="https://www.tiktok.com/@optiverseits?_r=1&_t=ZS-9CWXysC2HxN"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="TikTok"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-white/5 text-white/70 transition hover:bg-[#166534] hover:text-white"
             >

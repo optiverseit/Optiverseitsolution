@@ -1,75 +1,34 @@
-import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-import hero1 from "../../assets/hero/hero1.jpg";
-import hero2 from "../../assets/hero/hero2.jpg";
-import hero3 from "../../assets/hero/hero3.jpg";
-
-const heroSlides = [
-  {
-    image: hero1,
-    bgColor: "#040816",
-    gradient: "from-black/85 via-[#040816]/60 to-transparent",
-    mobilePosition: "82% 45%",
-    alt: "Optiverse IT Solution - Web Development & Digital Marketing Nepal",
-  },
-  {
-    image: hero2,
-    bgColor: "#165d91",
-    gradient: "from-[#0d3b5c]/95 via-[#104870]/60 to-transparent",
-    mobilePosition: "72% 50%",
-    alt: "IT Services and Software Development in Kathmandu Nepal",
-  },
-  {
-    image: hero3,
-    bgColor: "#093d70",
-    gradient: "from-[#052342]/95 via-[#072f57]/60 to-transparent",
-    mobilePosition: "75% 32%",
-    alt: "Digital Marketing and SEO Services Nepal",
-  },
-];
+import heroBanner from "../../assets/hero/Futuristic-Digital-Marketing-Banner.png";
 
 export default function HeroSection() {
-  const [currentImage, setCurrentImage] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentImage((prev) => (prev + 1) % heroSlides.length);
-    }, 10000);
-
-    return () => clearInterval(interval);
-  }, []);
-
   return (
     <section
       className="relative h-auto sm:h-auto lg:h-[calc(100vh-105px)] min-h-0 sm:min-h-[640px] w-full overflow-hidden bg-[#040816]"
       aria-label="Hero — Optiverse IT Solution, Top IT Company in Nepal"
     >
-      {heroSlides.map((slide, index) => (
+      <div className="absolute inset-0 bg-[#040816]" aria-hidden="true">
+        {/* Hero background image — fetchpriority high for LCP */}
+        <img
+          src={heroBanner}
+          alt="Optiverse IT Solution - Web Development & Digital Marketing Nepal"
+          className="absolute inset-0 w-full h-full object-cover object-center sm:object-right pointer-events-none select-none opacity-65 sm:opacity-100"
+          loading="eager"
+          fetchPriority="high"
+          decoding="sync"
+          width="1200"
+          height="800"
+        />
         <div
-          key={index}
-          className={`absolute inset-0 transition-opacity duration-1000 ${
-            index === currentImage ? "opacity-100" : "opacity-0 pointer-events-none"
-          }`}
-          style={{ backgroundColor: slide.bgColor }}
-          aria-hidden={index !== currentImage}
-        >
-          {/* Hero background image — first slide gets fetchpriority high for LCP */}
-          <img
-            src={slide.image}
-            alt={slide.alt}
-            style={{ objectPosition: slide.mobilePosition }}
-            className="absolute inset-0 w-full h-full object-cover pointer-events-none select-none opacity-65 sm:opacity-100 sm:!object-right transition-opacity"
-            loading={index === 0 ? "eager" : "lazy"}
-            fetchPriority={index === 0 ? "high" : "low"}
-            decoding={index === 0 ? "sync" : "async"}
-            width="1200"
-            height="800"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#040816] via-[#040816]/60 to-[#040816]/20 sm:hidden" aria-hidden="true" />
-          <div className={`absolute inset-0 bg-gradient-to-r ${slide.gradient}`} aria-hidden="true" />
-        </div>
-      ))}
+          className="absolute inset-0 bg-gradient-to-t from-[#040816] via-[#040816]/60 to-[#040816]/20 sm:hidden"
+          aria-hidden="true"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-r from-black/85 via-[#040816]/60 to-transparent"
+          aria-hidden="true"
+        />
+      </div>
 
       <div className="relative z-10 mx-auto flex h-full max-w-[1440px] items-center px-4 py-16 sm:px-6 sm:pt-12 sm:pb-8 lg:px-8 lg:pt-14">
         <div className="max-w-4xl text-white">
