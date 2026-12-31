@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 import {
   Megaphone,
   Share2,
@@ -8,8 +9,8 @@ import {
   TrendingUp,
   ArrowRight,
   CheckCircle2,
-  XCircle,
   ChevronDown,
+  ChevronRight,
   Layers,
 } from "lucide-react";
 import SEOHead from "../components/seo/SEOHead";
@@ -134,49 +135,58 @@ export default function DigitalMarketingPage() {
       />
 
       {/* ══════════════ HERO SECTION ══════════════ */}
-      <section className="relative overflow-hidden bg-[#03130c] pt-16 pb-20 sm:pt-24 sm:pb-24 px-4 sm:px-6 lg:px-8 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#071633] via-[#0b2347] to-[#0d3b2e] pt-16 pb-14 sm:pt-20 sm:pb-16 px-4 sm:px-6 lg:px-8 text-white border-b-4 border-[#f59e0b]">
         <div
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(22,163,74,0.28),transparent_42%),radial-gradient(circle_at_85%_70%,rgba(14,165,233,0.18),transparent_42%)]"
+          className="pointer-events-none absolute -top-28 -right-20 h-96 w-96 rounded-full bg-[#f59e0b]/15 blur-3xl"
           aria-hidden="true"
         />
         <div
-          className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:3.5rem_3.5rem]"
+          className="pointer-events-none absolute -bottom-28 left-1/4 h-80 w-80 rounded-full bg-[#10b981]/20 blur-3xl"
           aria-hidden="true"
         />
 
         <div className="relative z-10 mx-auto max-w-[1440px]">
+          {/* Breadcrumb (sr-only for accessibility & SEO) */}
+          <nav aria-label="Breadcrumb" className="sr-only">
+            <Link to="/">Home</Link>
+            <ChevronRight size={13} />
+            <span>Digital Marketing &amp; Paid Ads</span>
+          </nav>
+
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-7">
-              <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
-                Social Media, Paid Ads &amp;{" "}
-                <span className="bg-gradient-to-r from-emerald-400 via-lime-300 to-cyan-300 bg-clip-text text-transparent">
-                  Google Business Growth
-                </span>
-              </h1>
+            <div className="lg:col-span-7 space-y-6">
+              <div className="border-l-4 border-[#f59e0b] pl-5 space-y-3">
+                <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-black tracking-tight text-white leading-[1.12]">
+                  Social Media, Paid Ads &amp;{" "}
+                  <span className="bg-gradient-to-r from-[#fbbf24] via-[#34d399] to-[#38bdf8] bg-clip-text text-transparent">
+                    Google Business Growth
+                  </span>
+                </h1>
 
-              <p className="mt-5 text-sm sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                Stop paying for empty likes. Our unified Management, Marketing, Paid Advertising, and
-                Google Business Profile (GBP) packages turn local searches and social scrollers
-                into qualified leads and paying customers.
-              </p>
+                <p className="text-sm sm:text-lg text-[#cbd5e1] leading-relaxed max-w-2xl font-medium">
+                  Stop paying for empty likes. Our unified Management, Marketing, Paid Advertising, and
+                  Google Business Profile (GBP) packages turn local searches and social scrollers
+                  into qualified leads and paying customers.
+                </p>
+              </div>
 
-              <div className="mt-8 flex flex-wrap gap-3.5">
+              <div className="pt-1 flex flex-wrap gap-3">
                 <a
                   href="#dm-packages"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#166534] hover:bg-[#15803d] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-950/50 transition"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#166534] hover:bg-[#15803d] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-black/25 transition"
                 >
                   Explore All Packages <ArrowRight size={16} />
                 </a>
                 <a
                   href="#gbp-local-seo"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 hover:bg-white/15 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 hover:bg-white/15 px-5 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition"
                 >
-                  <MapPin size={16} className="text-emerald-400" /> Why GBP Matters
+                  <MapPin size={16} className="text-[#34d399]" /> Why GBP Matters
                 </a>
                 <button
                   type="button"
                   onClick={openAuditModal}
-                  className="inline-flex items-center gap-2 rounded-xl border border-amber-400/40 bg-amber-500/15 hover:bg-amber-500/25 px-6 py-3.5 text-sm font-bold text-amber-200 transition cursor-pointer"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#f59e0b]/50 bg-[#f59e0b]/15 hover:bg-[#f59e0b]/25 px-5 py-3.5 text-sm font-bold text-[#fde68a] transition cursor-pointer"
                 >
                   Free GBP &amp; Ad Audit
                 </button>
@@ -184,7 +194,9 @@ export default function DigitalMarketingPage() {
             </div>
 
             <div className="lg:col-span-5 flex justify-center">
-              <DigitalMarketingHeroVisual />
+              <div className="w-full rounded-3xl bg-[#041810]/90 p-4 sm:p-5 shadow-2xl shadow-black/40 border-2 border-[#f59e0b]/60">
+                <DigitalMarketingHeroVisual />
+              </div>
             </div>
           </div>
         </div>
@@ -328,22 +340,17 @@ export default function DigitalMarketingPage() {
 
           <div className="overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
             <div className="grid grid-cols-1 md:grid-cols-12 bg-slate-900 text-white text-xs font-extrabold uppercase tracking-wider p-4">
-              <div className="md:col-span-3">Area</div>
-              <div className="md:col-span-4 text-rose-300 hidden md:block">Typical Nepal Agencies</div>
-              <div className="md:col-span-5 text-emerald-300 hidden md:block">Optiverse Advantage</div>
+              <div className="md:col-span-4">Area</div>
+              <div className="md:col-span-8 text-emerald-300 hidden md:block">Optiverse Advantage</div>
             </div>
             <div className="divide-y divide-slate-200 bg-white">
               {competitorBenchmarks.map((row) => (
-                <div key={row.dimension} className="grid grid-cols-1 md:grid-cols-12 gap-3 p-4 sm:p-5 items-start">
-                  <div className="md:col-span-3 font-extrabold text-sm text-slate-900">
+                <div key={row.dimension} className="grid grid-cols-1 md:grid-cols-12 gap-3 p-4 sm:p-5 items-center">
+                  <div className="md:col-span-4 font-extrabold text-sm text-slate-900">
                     {row.dimension}
                   </div>
-                  <div className="md:col-span-4 flex items-start gap-2 text-xs text-slate-600">
-                    <XCircle size={15} className="shrink-0 text-rose-500 mt-0.5" />
-                    <span>{row.typicalNepalAgencies}</span>
-                  </div>
-                  <div className="md:col-span-5 flex items-start gap-2 text-xs font-semibold text-slate-800 bg-emerald-50/60 rounded-xl p-2.5 border border-emerald-100">
-                    <CheckCircle2 size={15} className="shrink-0 text-[#166534] mt-0.5" />
+                  <div className="md:col-span-8 flex items-start gap-2.5 text-xs sm:text-sm font-semibold text-slate-800 bg-emerald-50/60 rounded-xl p-3 border border-emerald-100">
+                    <CheckCircle2 size={16} className="shrink-0 text-[#166534] mt-0.5" />
                     <span>{row.optiverseAdvantage}</span>
                   </div>
                 </div>

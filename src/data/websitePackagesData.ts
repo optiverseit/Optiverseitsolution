@@ -235,7 +235,7 @@ export const coreWebsitePackages: WebsitePackage[] = [
       ],
     },
     whyThisWorks:
-      "This package gives a business a professional presence at a price point below the typical NPR 40K–60K business-website range, while still including SEO setup and Google Business Profile support—features that many low-cost template offers omit. It is designed to be an entry product that upgrades naturally into the Growth package.",
+      "This package gives a business a professional presence at a price point below the typical NPR 40K–60K business-website range, while still including SEO setup and Google Business Profile support, features that many low-cost template offers omit. It is designed to be an entry product that upgrades naturally into the Growth package.",
     crossLinks: [
       {
         targetPackageId: "growth-website-marketing",
@@ -305,7 +305,7 @@ export const coreWebsitePackages: WebsitePackage[] = [
         items: [
           {
             title: "8–12 Custom-Designed Dynamic Pages",
-            desc: "Completely tailored layout reflecting enterprise polish—no cookie-cutter templates.",
+            desc: "Completely tailored layout reflecting enterprise polish, with no cookie-cutter templates.",
           },
           {
             title: "Premium Customized UI/UX Design",
@@ -339,7 +339,7 @@ export const coreWebsitePackages: WebsitePackage[] = [
         items: [
           {
             title: "Service, Reservation or Inquiry Booking System",
-            desc: "Custom-tailored booking and reservation system suited to your business—such as service inquiries, consultation appointments, room/table reservations, or custom lead pipelines.",
+            desc: "Custom-tailored booking and reservation system suited to your business, such as service inquiries, consultation appointments, room/table reservations, or custom lead pipelines.",
           },
           {
             title: "Direct WhatsApp / Viber / Call Inquiry Integration",
@@ -450,7 +450,7 @@ export const coreWebsitePackages: WebsitePackage[] = [
       ],
     },
     whyThisWorks:
-      "This is Optiverse's main profit and differentiation package. It combines website development with ongoing content, local visibility, and lead generation—exactly where purely technical competitors such as Webtech Nepal are less prominent, and where Optiverse's video/multimedia capability becomes a real advantage.",
+      "This is Optiverse's main profit and differentiation package. It combines website development with ongoing content, local visibility, and lead generation, exactly where purely technical competitors such as Webtech Nepal are less prominent, and where Optiverse's video/multimedia capability becomes a real advantage.",
     crossLinks: [
       {
         targetPackageId: "starter-website",
@@ -1641,7 +1641,7 @@ export const nepalPaymentMethods = [
 
 export const strategicPositioning = {
   statement:
-    "Optiverse helps Nepali businesses launch, attract customers, and grow online—with a website, local SEO, social media, video content, and business systems in one place.",
+    "Optiverse helps Nepali businesses launch, attract customers, and grow online with a website, local SEO, social media, video content, and business systems in one place.",
   subtext:
     "We don't sell generic dead-end code or cheap template dumps. We engineer digital engines tailored to the Nepali business reality: local payment gateways, WhatsApp/Viber lead workflows, Google Business Profile supremacy, and multimedia video reels.",
 };

@@ -224,7 +224,7 @@ export const domainPackages: WebsitePackage[] = [
         items: [
           {
             title: "Tours, Travel, Trekking or Any One Fully Functional Booking System",
-            desc: "Fully functional, interactive booking and reservation system tailored for tours, travel packages, Himalayan trekking departures, or any one custom adventure booking workflow—complete with date selection, group size calculator, traveler detail capture, and automated inquiry notification.",
+            desc: "Fully functional, interactive booking and reservation system tailored for tours, travel packages, Himalayan trekking departures, or any one custom adventure booking workflow, complete with date selection, group size calculator, traveler detail capture, and automated inquiry notification.",
           },
           {
             title: "Downloadable PDF Tour Itinerary Generator",
@@ -583,7 +583,7 @@ export const domainPackages: WebsitePackage[] = [
       ],
     },
     whyThisWorks:
-      "Unlike generic website templates that offer no medical focus, this package provides verified NMC doctor cards, transparent OPD hours, and direct WhatsApp appointment routing—essential for capturing local neighborhood walk-ins.",
+      "Unlike generic website templates that offer no medical focus, this package provides verified NMC doctor cards, transparent OPD hours, and direct WhatsApp appointment routing, essential for capturing local neighborhood walk-ins.",
     crossLinks: [
       {
         targetPackageId: "clinic-growth-website",
@@ -1291,7 +1291,7 @@ export const domainPackages: WebsitePackage[] = [
       ],
     },
     whyThisWorks:
-      "Most education consultancies lose 30–40% of their student inquiries due to unorganized WhatsApp chats and spreadsheets. By bringing the entire student journey—from first inquiry to document upload and fee payment—into one portal, this package dramatically increases student conversions.",
+      "Most education consultancies lose 30–40% of their student inquiries due to unorganized WhatsApp chats and spreadsheets. By bringing the entire student journey (from first inquiry to document upload and fee payment) into one portal, this package dramatically increases student conversions.",
     crossLinks: [
       {
         targetPackageId: "school-growth-website",

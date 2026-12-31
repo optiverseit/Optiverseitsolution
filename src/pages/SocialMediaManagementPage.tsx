@@ -8,6 +8,7 @@ import {
   Video,
   ArrowRight,
   BarChart3,
+  ChevronRight,
   ShieldCheck,
 } from "lucide-react";
 import SEOHead from "../components/seo/SEOHead";
@@ -132,38 +133,51 @@ export default function SocialMediaManagementPage() {
       />
 
       {/* ══════════════ HERO SECTION ══════════════ */}
-      <section className="relative overflow-hidden bg-[#03130c] pt-16 pb-20 sm:pt-24 sm:pb-24 px-4 sm:px-6 lg:px-8 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#071633] via-[#0b2347] to-[#0d3b2e] pt-16 pb-14 sm:pt-20 sm:pb-16 px-4 sm:px-6 lg:px-8 text-white border-b-4 border-[#f59e0b]">
         <div
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(22,163,74,0.28),transparent_42%),radial-gradient(circle_at_85%_75%,rgba(14,165,233,0.18),transparent_42%)]"
+          className="pointer-events-none absolute -top-28 -right-20 h-96 w-96 rounded-full bg-[#f59e0b]/15 blur-3xl"
+          aria-hidden="true"
+        />
+        <div
+          className="pointer-events-none absolute -bottom-28 left-1/4 h-80 w-80 rounded-full bg-[#10b981]/20 blur-3xl"
           aria-hidden="true"
         />
 
         <div className="relative z-10 mx-auto max-w-[1440px]">
+          {/* Breadcrumb (sr-only for accessibility & SEO) */}
+          <nav aria-label="Breadcrumb" className="sr-only">
+            <Link to="/">Home</Link>
+            <ChevronRight size={13} />
+            <span>Social Media Management</span>
+          </nav>
+
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-7">
-              <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
-                Social Media Management &amp;{" "}
-                <span className="bg-gradient-to-r from-emerald-400 via-lime-300 to-cyan-300 bg-clip-text text-transparent">
-                  Profile Optimization
-                </span>
-              </h1>
+            <div className="lg:col-span-7 space-y-6">
+              <div className="border-l-4 border-[#f59e0b] pl-5 space-y-3">
+                <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-black tracking-tight text-white leading-[1.12]">
+                  Social Media Management &amp;{" "}
+                  <span className="bg-gradient-to-r from-[#fbbf24] via-[#34d399] to-[#38bdf8] bg-clip-text text-transparent">
+                    Profile Optimization
+                  </span>
+                </h1>
 
-              <p className="mt-5 text-sm sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                Consistent, high-trust brand presence across Facebook, Instagram, LinkedIn, and
-                Google Business Profile, complete with custom graphics, Reels shooting &amp; editing,
-                content calendars, and monthly reporting.
-              </p>
+                <p className="text-sm sm:text-lg text-[#cbd5e1] leading-relaxed max-w-2xl font-medium">
+                  Consistent, high-trust brand presence across Facebook, Instagram, LinkedIn, and
+                  Google Business Profile, complete with custom graphics, Reels shooting &amp; editing,
+                  content calendars, and monthly reporting.
+                </p>
+              </div>
 
-              <div className="mt-8 flex flex-wrap gap-3.5">
+              <div className="pt-1 flex flex-wrap gap-3">
                 <a
                   href="#smm-packages"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#166534] hover:bg-[#15803d] px-6 py-3.5 text-sm font-bold text-white shadow-lg transition"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#166534] hover:bg-[#15803d] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-black/25 transition"
                 >
                   View SMM Packages <ArrowRight size={16} />
                 </a>
                 <Link
                   to="/services/digital-marketing"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 hover:bg-white/15 px-6 py-3.5 text-sm font-bold text-white transition"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 hover:bg-white/15 px-5 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition"
                 >
                   Need Paid Ads Too? View Digital Marketing
                 </Link>
@@ -171,7 +185,9 @@ export default function SocialMediaManagementPage() {
             </div>
 
             <div className="lg:col-span-5 flex justify-center">
-              <SmmHeroVisual />
+              <div className="w-full rounded-3xl bg-[#041810]/90 p-4 sm:p-5 shadow-2xl shadow-black/40 border-2 border-[#f59e0b]/60">
+                <SmmHeroVisual />
+              </div>
             </div>
           </div>
         </div>

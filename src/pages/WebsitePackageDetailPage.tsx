@@ -518,28 +518,49 @@ export default function WebsitePackageDetailPage() {
               </div>
 
               {/* Sidebar Quick Cross-Package Switcher Widget */}
-              <div className="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm space-y-3">
-                <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 block">
-                  Switch / Compare Tiers
-                </span>
-                <div className="space-y-2">
+              <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm space-y-3.5">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#166534]">
+                    Switch / Compare Tiers
+                  </span>
+                  <Link
+                    to="/services/website-development"
+                    className="text-[11px] font-bold text-slate-500 hover:text-[#166534] transition"
+                  >
+                    All Plans
+                  </Link>
+                </div>
+
+                <div className="space-y-2.5">
                   {domainGroupPackages
                     .filter((p) => p.id !== pkg.id)
                     .map((other) => (
                       <Link
                         key={other.id}
                         to={`/services/website-development/${other.id}`}
-                        className="group flex items-center justify-between p-3 rounded-2xl border border-slate-200/80 bg-slate-50/60 hover:border-[#166534] hover:bg-emerald-50/40 transition"
+                        className="group block rounded-2xl border border-slate-200 bg-slate-50/50 p-3.5 hover:border-[#166534] hover:bg-white hover:shadow-md transition-all"
                       >
-                        <div>
-                          <div className="text-xs font-bold text-slate-900 group-hover:text-[#166534] transition">
-                            {other.name}
-                          </div>
-                          <div className="text-[11px] text-slate-500 font-medium">
-                            {other.startingPrice} • {other.timeline.split(" ")[0]} {other.timeline.split(" ")[1]}
-                          </div>
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="inline-flex items-center rounded-md bg-emerald-50 border border-emerald-200/80 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#166534]">
+                            {other.tier}
+                          </span>
+                          <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-200/70 text-slate-600 group-hover:bg-[#166534] group-hover:text-white transition">
+                            <ArrowRight size={12} className="group-hover:translate-x-0.5 transition" />
+                          </span>
                         </div>
-                        <ArrowRight size={13} className="text-slate-400 group-hover:text-[#166534] group-hover:translate-x-0.5 transition shrink-0 ml-2" />
+
+                        <div className="mt-2 text-sm font-black text-slate-900 group-hover:text-[#166534] transition">
+                          {other.name}
+                        </div>
+
+                        <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-slate-200/70">
+                          <span className="text-sm font-black text-[#166534]">
+                            {other.startingPrice}
+                          </span>
+                          <span className="text-[11px] font-semibold text-slate-500">
+                            {other.timeline.split("after")[0].trim()}
+                          </span>
+                        </div>
                       </Link>
                     ))}
                 </div>
